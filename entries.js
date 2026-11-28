@@ -2962,7 +2962,7 @@ var CAPTURES = [
             "night was over. The graphic presents a proper David and Goliath " +
             "story, lining up the differences between the clubs so the " +
             "embarrassment gets its own supporting table. Those figures are the " +
-            "graphic's, not mine, and I have not checked any of them. My only " +
+            "graphics, not mine, and I have not checked any of them. My only " +
             "regret was missing it live. The comments supplied some extra " +
             "entertainment: plenty of Arsenal fans trying to make peace with " +
             "what had happened, and I enjoyed reading it. Sports had pretty much " +
@@ -2971,6 +2971,1127 @@ var CAPTURES = [
             "particularly hard to hold my attention. For once the next visible " +
             "item was not a gambling invitation, although the Boosted label " +
             "means promotion was still part of the frame."
+  },
+     ,{
+    id:    "064",
+    week:  10,
+    date:  "2026-10-28",
+    time:  "08:59",
+    title: "In Rockstar We Trust",
+    dek:   "A single scroll. A larger story.",
+    image: "images/capture-064.png",
+    alt:   "An X For You feed with an Apple TV activity indicator at the top of the screen. DeltaSynthesis criticizes Rockstar's restrictive mission design and calls for changes in GTA VI. An attached video frame reads 'FAILED' and 'The gang was abandoned.' Beneath it, a truncated quoted post from Synth Potato defends the missions in GTA 5 and Red Dead Redemption 1 and 2. The next post is a Giannis Antetokounmpo advertisement reading 'New team, same Giannis' and tagging Kalshi, with a partially visible basketball video.",
+    tags:  ["gta-6", "rockstar", "gaming", "borrowed-frame", "kalshi", "the-second-item", "thread"],
+    demand:   "provoke",
+    followed: false,
+    obscured: false,
+    cutOff:   true,
+
+    preview: "Coffee, The Twilight Zone, and a debate about Rockstar's mission " +
+             "design. A full morning before I have even gotten ready for work.",
+
+    pins: [
+      { x: 50, y: 3.2,  label: "OUTSIDE THE FRAME", text: "Another screen is already part of my morning" },
+      { x: 60, y: 34,   label: "FRAMING",           text: "A familiar design complaint becomes a demand for the next game" },
+      { x: 38, y: 49,   label: "COUNTERPOINT",      text: "The failure screen and the quoted defense sit in one frame" },
+      { x: 80, y: 82.6, label: "SURROUNDINGS",      text: "Different debate, same familiar advertiser" }
+    ],
+
+    record: "On October 28, 2026, at 8:59 a.m., I took this screenshot after " +
+            "finishing my coffee and before getting ready for work. I was " +
+            "watching The Twilight Zone on Apple TV, and its activity indicator " +
+            "is visible at the top of the screen. The first post concerned " +
+            "Rockstar's mission design and expectations for GTA VI. The Giannis " +
+            "advertisement for Kalshi appeared directly below it. I do not " +
+            "follow any of the accounts shown.",
+
+    remark: "Personally, I expect a Rockstar game to play like a Rockstar game. " +
+            "Plain and simple. Mission design is a valid criticism, and I " +
+            "understand why failing a mission for moving ahead of the group " +
+            "would frustrate someone. But part of what I enjoy about these games " +
+            "is their storytelling, and I think that sometimes limits how much " +
+            "freedom a mission can offer. I am closer to the quoted post's " +
+            "position here, even if I would not dismiss the complaint entirely. " +
+            "We will see how GTA VI turns out. Until then, I trust Rockstar " +
+            "developers with my life. A perfectly measured response, obviously. " +
+            "The Apple TV indicator catches something the post itself cannot " +
+            "explain: I was watching The Twilight Zone while finishing my " +
+            "morning routine. X was another place my attention went before work, " +
+            "alongside something I had already chosen to watch. It supplied a " +
+            "disagreement about a game I am looking forward to, while Giannis " +
+            "and Kalshi returned beneath it. At this point that advertisement " +
+            "feels like it is teasing me. The conversation changes; the " +
+            "invitation below it is becoming very familiar."
+  },
+     ,{
+    id:    "065",
+    week:  10,
+    date:  "2026-10-29",
+    time:  "20:29",
+    title: "Whatever You're Doing, Good Luck",
+    dek:   "A single scroll. A larger story.",
+    image: "images/capture-065.png",
+    alt:   "An X For You feed shows a Panthers versus Packers live game banner and a partially visible Cavaliers versus Hawks tile. Eric Bernhagen's post describes a loud bass challenge involving sixteen speakers, two subwoofers, megaphones and microphone feedback. The muted video frame shows a man seated with straps across his torso and around his lower legs, surrounded by speakers, with megaphones positioned beside his head. An older post from the same account is partially visible beneath the video.",
+    tags:  ["loud-bass-challenge", "spectacle", "unfamiliar-account", "always-live", "thread"],
+    demand:   "distract",
+    followed: false,
+    obscured: false,
+    cutOff:   true,
+
+    preview: "I finished dinner and opened X to find a man surrounded by speakers " +
+             "and megaphones. I wish him well in his endeavors, whatever they are.",
+
+    pins: [
+      { x: 51, y: 20.6, label: "SURROUNDINGS", text: "Familiar sports updates sit above something completely unfamiliar" },
+      { x: 60, y: 32.2, label: "FRAMING",      text: "A list of equipment explains the setup but not the purpose" },
+      { x: 63, y: 52,   label: "FOREGROUND",   text: "The spectacle arrives before any context" },
+      { x:  7, y: 88.5, label: "CONTINUITY",   text: "My first encounter is already part of something ongoing" }
+    ],
+
+    record: "On October 29, 2026, at 8:29 p.m., I took this screenshot while " +
+            "relaxing after dinner with my girlfriend. This was the first post I " +
+            "had seen from Eric Bernhagen, and I was not familiar with the " +
+            "purpose of his videos. No advertisement appeared beneath the first " +
+            "post. I do not follow any of the accounts shown.",
+
+    remark: "I honestly do not know what to make of this one. The caption tells " +
+            "me what equipment is involved, but I am still missing the part " +
+            "where I understand why. The older post quoted underneath suggests " +
+            "this was not his first attempt, even though it was my first " +
+            "encounter with him, so I have arrived somewhere in the middle of " +
+            "the loud bass challenge. After so many posts about sports " +
+            "rivalries, politics and games I am looking forward to, this feels " +
+            "like one of those moments when my feed offers something I cannot " +
+            "immediately connect to my interests. I do not know his motives or " +
+            "whether he will become a recurring character in my captures. I also " +
+            "do not need to manufacture a strong opinion about every stranger X " +
+            "introduces me to. For now, I wish him the best of luck in whatever " +
+            "it is he is trying to do. Worth noting for the record: nothing was " +
+            "selling me anything underneath this one."
+  },
+     ,{
+    id:    "066",
+    week:  10,
+    date:  "2026-10-30",
+    time:  "10:30",
+    title: "Wrong Team, Same Ad",
+    dek:   "A single scroll. A larger story.",
+    image: "images/capture-066.png",
+    alt:   "An X For You feed shows an Al Jazeera live banner beneath the navigation tabs and an Apple TV activity indicator at the top of the screen. A post from 1OF1 says the poster is done with football and quotes Underdog NFL's post about Christian Watson's return. The embedded video shows a football player wearing number nine walking through a stadium tunnel, with a Green Bay Packers attribution across the bottom. Below is a Giannis Antetokounmpo advertisement tagging Kalshi, with a partially visible basketball video.",
+    tags:  ["football", "fandom", "borrowed-frame", "kalshi", "the-second-item", "always-live", "thread"],
+    demand:   "distract",
+    followed: false,
+    obscured: false,
+    cutOff:   true,
+
+    preview: "If it is not about the Seahawks, I am going to need a better reason " +
+             "to care. Kalshi, however, remains committed.",
+
+    pins: [
+      { x: 55, y: 30.7, label: "RESPONSE",     text: "A strong reaction arrives without an explanation" },
+      { x: 72, y: 39.2, label: "CONTEXT",      text: "The quoted headline does not explain the reaction above it" },
+      { x: 27, y: 55.5, label: "SOURCE",       text: "A team's own footage reaches me through two other accounts" },
+      { x: 80, y: 71,   label: "SURROUNDINGS", text: "The familiar pitch needs no introduction" }
+    ],
+
+    record: "On October 30, 2026, at 10:30 a.m., I took this screenshot while " +
+            "relaxing with my morning coffee. I did not understand the context " +
+            "of the first post or the post it quoted, and I was not interested " +
+            "in investigating. The Giannis advertisement for Kalshi appeared " +
+            "beneath them. An Apple TV activity indicator and the Al Jazeera " +
+            "live banner were also visible. I do not follow any of the accounts " +
+            "shown.",
+
+    remark: "I honestly have no idea what prompted this reaction. The quoted " +
+            "post says the crowd welcomed Christian Watson back, and apparently " +
+            "that was enough for someone to announce they were done with " +
+            "football. There may be a joke or some context I am missing, but I " +
+            "was not particularly interested in finding out. If it is not about " +
+            "the Seahawks, good luck getting me invested over my morning coffee. " +
+            "Sports frequently hold my attention, but that does not mean every " +
+            "football post will do it. This one seems to expect me to arrive " +
+            "already understanding why the clip deserves that reaction. I did " +
+            "not, and I was fine leaving it that way. The footage itself belongs " +
+            "to the team, passed through Underdog NFL and then through 1OF1, " +
+            "and by the time it reached me the only thing attached to it was " +
+            "someone else's verdict. Giannis and Kalshi, on the other hand, " +
+            "required no explanation. After several appearances in the same " +
+            "slot, that advertisement is becoming one of the easiest things in " +
+            "my feed to recognize. I admire their consistency. It has not made " +
+            "me any more interested."
+  },
+     ,{
+    id:    "067",
+    week:  10,
+    date:  "2026-10-31",
+    time:  "19:45",
+    title: "Trick or Bet",
+    dek:   "A single scroll. A larger story.",
+    image: "images/capture-067.png",
+    alt:   "An X For You feed shows a Philadelphia versus Charlotte basketball game banner beside a partially visible Al Jazeera live tile. Kalshi FC posts a statistic claiming that Inter Milan lost only three of their last forty Serie A games, all against AC Milan. Two photographs show an AC Milan player with his arms extended and an Inter Milan player with his hands on his head. Below, a Fanatics Sports advertisement promotes bet protection, with partially visible sportsbook imagery.",
+    tags:  ["football", "halloween", "kalshi", "fanatics", "the-second-item", "always-live", "thread"],
+    demand:   "sell",
+    followed: false,
+    obscured: false,
+    cutOff:   true,
+
+    preview: "I was handing out candy. My feed had a different kind of offer.",
+
+    pins: [
+      { x: 52, y: 20.6, label: "SURROUNDINGS", text: "Live sports sit above the sports post and the sportsbook" },
+      { x: 70, y: 25.6, label: "SOURCE",       text: "A betting company supplies the first post, with no Ad label" },
+      { x: 82, y: 30.6, label: "FRAMING",      text: "Ordinary football trivia gets the emergency treatment" },
+      { x:  7, y: 70.5, label: "INVITATION",   text: "The second item sells protection for the betting itself" }
+    ],
+
+    record: "On October 31, 2026, at 7:45 p.m., I took this screenshot while " +
+            "handing out candy with my girlfriend and her roommate at their " +
+            "house. I remembered I needed my daily capture and thought I would " +
+            "forget if I waited. The first post was a football statistic from " +
+            "Kalshi FC, followed by a Fanatics Sports advertisement. I was not " +
+            "particularly interested in the statistic and had no interest in " +
+            "investigating the advertised bet protection. I do not follow any of " +
+            "the accounts shown.",
+
+    remark: "Happy Halloween. I was enjoying the evening and remembered I still " +
+            "had a capture to take. The first post was a fun fact, and that was " +
+            "about the extent of my reaction. Despite the sirens and the words " +
+            "CRAZY STAT, I did not feel especially compelled to spend time on " +
+            "it. Sometimes the reason I open X is simply to keep this project " +
+            "going. Fanatics then offered bet protection, which I have no " +
+            "interest in learning more about. With Kalshi supplying the football " +
+            "trivia above it, the two posts almost look like a coordinated " +
+            "effort, although their placement does not establish any actual " +
+            "partnership. What interests me is that a betting company can occupy " +
+            "the first slot through sports content while another takes the " +
+            "second through an explicit advertisement. Only one of those two " +
+            "posts is labeled Ad. In October I logged an exception where a " +
+            "gambling advertisement arrived as the first item; this is the " +
+            "quieter version of the same thing, where the first item is a " +
+            "betting company writing about football. The commercial presence " +
+            "extends beyond the post that admits to being commercial. I was busy " +
+            "giving out candy; they were still trying to get me to put money down."
+  },
+     ,{
+    id:    "068",
+    week:  10,
+    date:  "2026-11-01",
+    time:  "11:58",
+    title: "An Entirely Unbiased Take",
+    dek:   "A single scroll. A larger story.",
+    image: "images/capture-068.png",
+    alt:   "An X For You feed shows an Al Jazeera 'Listen Live' banner. EiF criticizes a penalty decision, stating that there was no shirt pull, clear contact or clipping of legs. The post quotes another account's football video, showing players in maroon and in white and green kits near the ball. The heart beneath the post is pink. Below, a Kalshi advertisement reads 'Trade on Crypto markets with Kalshi. Live across the U.S.,' with partially visible promotional graphics.",
+    tags:  ["real-madrid", "football-rivalry", "borrowed-frame", "kalshi", "the-second-item", "always-live", "liked-before-capture", "rule-break", "thread"],
+    demand:   "provoke",
+    followed: false,
+    obscured: false,
+    cutOff:   true,
+
+    preview: "Two minutes left in my capture window, and just enough time for some " +
+             "entirely unbiased commentary about Real Madrid.",
+
+    pins: [
+      { x: 60, y: 30.6, label: "FRAMING",      text: "The verdict arrives before the footage" },
+      { x: 89, y: 44.5, label: "SOURCE",       text: "Someone else's clip becomes evidence for the argument" },
+      { x:  7, y: 69,   label: "INTERACTION",  text: "The pink heart records that I agreed before I captured" },
+      { x: 60, y: 79,   label: "SURROUNDINGS", text: "The familiar advertiser returns with a different market" }
+    ],
+
+    record: "On November 1, 2026, at 11:58 a.m., I took this screenshot while " +
+            "hanging out at my girlfriend's house, two minutes before my capture " +
+            "window closed. The first post criticized a penalty decision " +
+            "involving Real Madrid. The screenshot shows the post already liked, " +
+            "which breaks my capture-before-interaction rule. A Kalshi " +
+            "advertisement for crypto trading appeared below it. I do not follow " +
+            "any of the accounts shown.",
+
+    remark: "Real Madrid benefiting from a questionable decision? Naturally, I " +
+            "arrived with a completely open mind. As a Barcelona fan, this is " +
+            "exactly the kind of post that gives my rivalry somewhere to go. My " +
+            "instinct is to call it another robbery, but that is my fan " +
+            "reaction, not something this screenshot proves. The still frame " +
+            "cannot settle whether the decision was right, and the caption " +
+            "supplies a confident judgment before the clip even begins, which is " +
+            "a judgment I was already inclined to agree with. The pink heart " +
+            "makes this capture worth flagging. Whatever my usual " +
+            "screenshot-before-interaction rule, the image records that I had " +
+            "already liked this one, so my reaction is part of the frame rather " +
+            "than something I brought to it afterward. That is the second time " +
+            "this has happened in the collection, and both times I only noticed " +
+            "when I looked at the screenshot. I barely made the capture window, " +
+            "but apparently there was still time to endorse some Real Madrid " +
+            "criticism. Kalshi then offered its services in the usual spot, this " +
+            "time advertising crypto markets rather than a bet on the match. " +
+            "Different subject, familiar invitation."
+  },
+     ,{
+    id:    "069",
+    week:  11,
+    date:  "2026-11-02",
+    time:  "08:55",
+    title: "The Race Ends, the Arguments Don't",
+    dek:   "A single scroll. A larger story.",
+    image: "images/capture-069.png",
+    alt:   "An X For You feed shows an Al Jazeera 'Listen Live' banner. Cam37 writes 'I give up' above a quoted BenSxr post asking why Verstappen received no penalty and tagging the FIA, Formula 1 and the Mexico Grand Prix. The attached photograph shows a Red Bull Formula 1 car beside painted grid markings. Below is a partially visible FOX One advertisement promoting election coverage with Bret Baier and Martha MacCallum.",
+    tags:  ["formula-1", "max-verstappen", "fandom", "borrowed-frame", "fox-one", "always-live", "thread"],
+    demand:   "provoke",
+    followed: false,
+    obscured: false,
+    cutOff:   true,
+
+    preview: "The race is over, but apparently we still need to hand out " +
+             "penalties. Let me finish my coffee first.",
+
+    pins: [
+      { x: 60, y: 28.5, label: "RESPONSE",     text: "Frustration becomes the introduction to someone else's complaint" },
+      { x: 75, y: 32.6, label: "FRAMING",      text: "A question implies that an infringement went unpunished" },
+      { x: 30, y: 52,   label: "EVIDENCE",     text: "One photograph is asked to carry the whole argument" },
+      { x:  7, y: 87.5, label: "SURROUNDINGS", text: "Election coverage takes the slot the betting ads usually hold" }
+    ],
+
+    record: "On November 2, 2026, at 8:55 a.m., I took this screenshot while " +
+            "having my coffee, the morning after a race. The first post quoted a " +
+            "complaint about Max Verstappen not receiving a penalty. I regarded " +
+            "it as a nonissue. A FOX One advertisement for election coverage " +
+            "appeared below it, and no gambling advertisement was visible. I do " +
+            "not follow any of the accounts shown.",
+
+    remark: "It is not a race weekend without a little controversy, and " +
+            "apparently that extends into Monday morning. Verstappen is my " +
+            "favorite driver, so a post questioning why he escaped a penalty was " +
+            "always going to catch my attention. My reaction was that the poster " +
+            "did not understand what would actually warrant one. I saw a " +
+            "nonissue being presented as another reason to complain, though a " +
+            "single photograph cannot settle that either way. Yesterday's " +
+            "capture gave me a refereeing complaint about Real Madrid that I was " +
+            "happy to agree with. Today the complaint targets someone I support, " +
+            "and I am immediately skeptical. That does not make the two " +
+            "situations equivalent, but it does make my own loyalties part of " +
+            "how I encounter them, and the two captures sit one day apart in " +
+            "this archive so the comparison is hard to avoid. Both posts arrive " +
+            "with someone else's verdict already attached. Below this one the " +
+            "advertiser changes: FOX One takes the space where I have grown " +
+            "accustomed to seeing Kalshi, offering election coverage instead."
+  },
+     ,{
+    id:    "070",
+    week:  11,
+    date:  "2026-11-03",
+    time:  "22:27",
+    title: "New Results, Same Giannis",
+    dek:   "A single scroll. A larger story.",
+    image: "images/capture-070.png",
+    alt:   "An X For You feed displays a '2026 Midterm Elections' live banner. Aaron Rupar writes 'checking in on how Fox is trying to spin things' above a Fox News video frame showing House and Senate seat counts and partial Michigan governor results. Below, a Giannis Antetokounmpo advertisement reads 'New team, same Giannis' and tags Kalshi. Its basketball video sits above an app installation card labeled 'Kalshi: Trade Sports & Events.'",
+    tags:  ["elections", "media-framing", "borrowed-frame", "kalshi", "the-second-item", "always-live", "thread"],
+    demand:   "amuse",
+    followed: false,
+    obscured: false,
+    cutOff:   false,
+
+    preview: "Election night brings a new scoreboard. Giannis and Kalshi stick " +
+             "with their usual pitch.",
+
+    pins: [
+      { x: 74, y: 20.6, label: "SURROUNDINGS", text: "Election coverage takes over the live banner" },
+      { x: 90, y: 28,   label: "FRAMING",      text: "The caption tells me to watch for spin before the clip plays" },
+      { x:  7, y: 40,   label: "EVIDENCE",     text: "A partial count becomes the backdrop for commentary" },
+      { x:  7, y: 87,   label: "INVITATION",   text: "The familiar celebrity pitch leads straight to an install button" }
+    ],
+
+    record: "On November 3, 2026, at 10:27 p.m., I took this screenshot on " +
+            "election night. I was amused by what I read as Fox News struggling " +
+            "to frame results that looked favorable to Democrats. The first post " +
+            "was Aaron Rupar's commentary accompanying a Fox clip. A Giannis " +
+            "Antetokounmpo advertisement for Kalshi followed it. I do not follow " +
+            "any of the accounts shown.",
+
+    remark: "Ah, election night in America. What I was seeing felt like a blue " +
+            "wave, and watching Fox try to explain it was entertaining. Rupar's " +
+            "caption already frames the clip as an exercise in spin, so it " +
+            "arrives with an interpretation I am happy to entertain, and I " +
+            "should be honest that I accepted it before watching anything. My " +
+            "reaction was that I was watching a meltdown, though a still frame " +
+            "of a results board cannot establish a broadcast's tone, and the " +
+            "numbers on screen are partial counts rather than outcomes. I am " +
+            "sure they would soon return to the truly pressing issues, like " +
+            "policing bathrooms and arguing about who belongs in women's sports. " +
+            "In case it needs spelling out, that is sarcasm. The last capture " +
+            "had FOX One paying to promote its election coverage. Here, Fox " +
+            "reaches me through someone making fun of that coverage. The source " +
+            "is familiar; the reason I am being invited to watch has changed. " +
+            "Kalshi, meanwhile, keeps its approach remarkably consistent. The " +
+            "election banner and the results make this frame specific to one " +
+            "night, while the Giannis advertisement could have come straight " +
+            "from several earlier captures. It almost feels like an invitation " +
+            "to celebrate by putting money down, although nothing in the " +
+            "advertisement mentions the election. I am good."
+  },
+     ,{
+    id:    "071",
+    week:  11,
+    date:  "2026-11-04",
+    time:  "08:45",
+    title: "Everyone's Fault but Mine",
+    dek:   "A single scroll. A larger story.",
+    image: "images/capture-071.png",
+    alt:   "An X For You feed displays a '2026 Midterm Elections' live banner. Trey the Explainer comments on Trump's tone and quotes an Acyn post reporting remarks about election losses and not feeling guilty. The embedded Fox News video frame shows the White House at night, House and Senate seat graphics, partial Idaho governor results, and the headline 'Trump: I can work with Democrats on many things.' Below is a Kalshi advertisement promoting sports trading, with a partially visible '2027 NFL Champion' market.",
+    tags:  ["elections", "accountability", "borrowed-frame", "kalshi", "the-second-item", "always-live", "thread"],
+    demand:   "amuse",
+    followed: false,
+    obscured: false,
+    cutOff:   true,
+
+    preview: "Take credit before the vote, create distance afterward. No Giannis " +
+             "this morning, but Kalshi still clocked in.",
+
+    pins: [
+      { x: 60, y: 32,   label: "FRAMING",      text: "The reaction tells me to hear defeat in his voice" },
+      { x: 55, y: 43.4, label: "RESPONSE",     text: "The excerpt chosen for me ends on not feeling guilty" },
+      { x: 30, y: 55.5, label: "CONTRAST",     text: "The broadcast's own headline selects a different sentence" },
+      { x:  7, y: 78.5, label: "SURROUNDINGS", text: "The celebrity is gone; the advertiser keeps its position" }
+    ],
+
+    record: "On November 4, 2026, at 8:45 a.m., I took this screenshot while " +
+            "having coffee before work, the morning after the election. The " +
+            "first post was Trey the Explainer's reaction to an Acyn post " +
+            "carrying remarks from a Trump appearance on Fox News. I read the " +
+            "response as avoiding accountability for the results. A Kalshi " +
+            "sports trading advertisement followed it. I do not follow any of " +
+            "the accounts shown.",
+
+    remark: "The election-night commentary carried straight into my morning " +
+            "coffee. My reaction was that Trump was happy to make the election " +
+            "about himself beforehand and much less interested in owning the " +
+            "outcome. The message I remember was to vote as though he were on " +
+            "the ballot, although that is my recollection and not something " +
+            "this frame shows. Given how I understood the results, it might not " +
+            "have been his best pitch. What stands out in the screenshot is how " +
+            "each account hands me a different way to read the same appearance. " +
+            "Fox's own headline emphasizes working with Democrats. Acyn selects " +
+            "the line about not feeling guilty. Trey presents the tone as " +
+            "evidence that he knows he has lost. Three choices about what " +
+            "deserves my attention, made before I arrived, and the one at the " +
+            "top matches the reading I was already inclined toward. I never " +
+            "heard the audio, so the tone I am agreeing about is one I have " +
+            "only been told about. Kalshi returns beneath all of it, this time " +
+            "without Giannis. The familiar face is gone; the offer remains. " +
+            "After a night of watching political winners and losers, apparently " +
+            "I could start putting money on sporting ones. I will stick with my " +
+            "coffee."
+  },
+     ,{
+    id:    "072",
+    week:  11,
+    date:  "2026-11-05",
+    time:  "21:17",
+    title: "Earn My Attention Back",
+    dek:   "A single scroll. A larger story.",
+    image: "images/capture-072.png",
+    alt:   "An X For You feed shows a Bruins versus Penguins live game banner beside a partially visible Flyers versus Rangers tile. A large NHL Gametime promotion displays a hockey rink interface with Feed, Stats, Plays, Chat and Odds tabs, the headline 'Every NHL game. Live on X.', a description of live updates and discussion features, and an 'Enter the hub' button. Below, Mike Quinn criticizes international games above a partially visible photograph of a locker room.",
+    tags:  ["nhl", "fandom", "platform-promotion", "always-live", "thread"],
+    demand:   "sell",
+    followed: false,
+    obscured: false,
+    cutOff:   true,
+
+    preview: "The Rangers have to earn my attention back. Apparently X would like " +
+             "to help them try.",
+
+    pins: [
+      { x: 50, y: 20.2, label: "SURROUNDINGS", text: "Hockey already occupies the space above the feed" },
+      { x: 72.5, y: 44.3, label: "ODDS",       text: "The platform's own hub carries a tab for odds" },
+      { x: 93, y: 52.3, label: "PROMOTION",    text: "X gives its own product the first position" },
+      { x: 50, y: 60.7, label: "INVITATION",   text: "Following the sport becomes a reason to stay on the platform" },
+      { x: 90, y: 74,   label: "NEXT POST",    text: "More sports, and not much more interest from me" }
+    ],
+
+    record: "On November 5, 2026, at 9:17 p.m., I took this screenshot while " +
+            "relaxing with my girlfriend. The first item was a promotion for NHL " +
+            "Gametime on X, followed by a post about international games and a " +
+            "locker room. I do not follow the NHL particularly closely these " +
+            "days, despite being a Rangers fan. Neither item interested me much. " +
+            "No advertisement from an outside brand appeared in this frame. I do " +
+            "not follow any of the accounts shown.",
+
+    remark: "This was a new sight for me. Instead of an account's post followed " +
+            "by an advertiser, the first thing in my feed was X promoting " +
+            "something of its own. The card offers live updates, stats, " +
+            "highlights and chat, giving me several reasons to enter its hockey " +
+            "hub. Apparently being on X already is not enough; there is another " +
+            "part of X I should be spending time in. It carries no Ad label and " +
+            "no account header, which is worth saying out loud: the one item " +
+            "here selling me something is the only one that does not have to " +
+            "say so. The tabs inside that mockup read Feed, Stats, Plays, Chat " +
+            "and Odds. After seventy days of logging a betting invitation " +
+            "underneath the first post, here it is inside the platform's own " +
+            "product instead. Do not let the hockey banners fool you, though. I " +
+            "am a bit of a disenfranchised Rangers fan, and they have to earn my " +
+            "attention back. Maybe this was an attempt to pull me toward hockey, " +
+            "but the screenshot cannot tell me why the promotion appeared. What " +
+            "it does show is hockey occupying both the live banner and most of " +
+            "the feed before I reach an actual account's post. The locker-room " +
+            "discussion below did not do much for me either. Sports are usually " +
+            "a reliable way to get my attention, but that does not mean every " +
+            "sports post will land. Tonight I was fine hanging out with my " +
+            "girlfriend."
+  },
+     ,{
+    id:    "073",
+    week:  11,
+    date:  "2026-11-06",
+    time:  "08:21",
+    title: "Coffee With a Side of Fetterman",
+    dek:   "A single scroll. A larger story.",
+    image: "images/capture-073.png",
+    alt:   "An X For You feed displays a Manchester United live press-conference banner. A HOT SPOT post claims that Jon Stewart reminded John Fetterman he represents the United States rather than Israel. Its embedded video shows Fetterman seated in an office with both hands raised, with The Weekly Show branding in the corner and a HOT SPOT attribution across the lower left. Below is a Kalshi advertisement promoting a perpetuals exchange, with the text 'More Exposure Starts With One Slider' and a partially visible Bitcoin trading graphic.",
+    tags:  ["john-fetterman", "political-framing", "borrowed-frame", "kalshi", "the-second-item", "always-live", "thread"],
+    demand:   "provoke",
+    followed: false,
+    obscured: false,
+    cutOff:   true,
+
+    preview: "Friday morning coffee and John Fetterman. One of those things was " +
+             "welcome.",
+
+    pins: [
+      { x: 88, y: 20.5, label: "SURROUNDINGS", text: "An unrelated live event competes for attention above the post" },
+      { x:  7, y: 31.5, label: "FRAMING",      text: "The caption delivers its verdict before the clip can play" },
+      { x: 22, y: 50,   label: "SOURCE",       text: "A show's interview, selected and captioned by a third account" },
+      { x:  7, y: 69,   label: "INVITATION",   text: "Political frustration sits directly above another financial pitch" }
+    ],
+
+    record: "On November 6, 2026, at 8:21 a.m., I took this screenshot while " +
+            "having my morning coffee. The first post was from HOT SPOT, " +
+            "carrying a clip of John Fetterman from Jon Stewart's interview " +
+            "program. It brought up my frustration with what I read as " +
+            "Fetterman's priorities. A Kalshi advertisement promoting perpetuals " +
+            "trading appeared directly below. I do not follow any of the " +
+            "accounts shown.",
+
+    remark: "Fetterman was not exactly who I wanted joining me for coffee. My " +
+            "reaction was that a United States senator seemed more invested in " +
+            "advocating for another country than in representing the people who " +
+            "elected him. That is my opinion of his record, not something this " +
+            "frame establishes. He is one of those politicians whose appeal I " +
+            "have a hard time understanding, one of many these days. What the " +
+            "screenshot does establish is the order things reached me in. The " +
+            "caption gives me its interpretation before I get anywhere near the " +
+            "video, and the video itself is a muted still. HOT SPOT presents the " +
+            "exchange as Stewart reminding Fetterman whom he represents, which " +
+            "lines up with the opinion I already held. That is worth saying " +
+            "plainly: I am looking at an excerpt chosen by one account, from a " +
+            "programme made by another, and the framing did not have to work " +
+            "very hard to get me on board. I never heard a word of it. Below it, " +
+            "Kalshi returns promising more exposure. At this point I have had " +
+            "plenty of exposure to Kalshi. The political figures change, the " +
+            "topics change, and the advertiser keeps showing up. This offer is " +
+            "about crypto trading rather than sports, but it still occupies the " +
+            "same familiar spot beneath whatever has caught my attention that " +
+            "morning."
+  },
+     ,{
+    id:    "074",
+    week:  11,
+    date:  "2026-11-07",
+    time:  "20:24",
+    title: "Even Kalshi Took the Night Off",
+    dek:   "A single scroll. A larger story.",
+    image: "images/capture-074.png",
+    alt:   "An X For You feed shows a Knicks versus Cavaliers live game banner beside a partially visible hockey tile. Antidepressant Content asks viewers to imagine discovering a warm bed after a lifetime of seeking shelter. It quotes its own older post, dated October 18, 2025, describing a rescue cat's first comfortable bed. The video frame shows a cat beside a round padded bed inside a wire enclosure. A FOX One post promoting news coverage is partially visible below.",
+    tags:  ["cats", "comfort", "recirculation", "fox-one", "always-live", "thread"],
+    demand:   "amuse",
+    followed: false,
+    obscured: false,
+    cutOff:   true,
+
+    preview: "A soft bed, a little cat, and no Kalshi. Saturday night was looking " +
+             "pretty good.",
+
+    pins: [
+      { x: 87, y: 32.6, label: "FRAMING",      text: "The caption asks me to imagine the comfort before I see it" },
+      { x:  7, y: 37,   label: "SOURCE",       text: "The account quotes itself, from more than a year ago" },
+      { x: 58, y: 63,   label: "FOREGROUND",   text: "Something small becomes the whole attraction" },
+      { x:  7, y: 84.4, label: "SURROUNDINGS", text: "The invitation to follow the news waits below the break from it" }
+    ],
+
+    record: "On November 7, 2026, at 8:24 p.m., I took this screenshot while " +
+            "relaxing at home. The first post was from Antidepressant Content, " +
+            "quoting its own older video post about a rescue cat experiencing a " +
+            "comfortable bed for the first time. I found it heartwarming and " +
+            "welcomed the break from my usual feed. A FOX One post appeared " +
+            "below rather than a gambling advertisement. I do not follow any of " +
+            "the accounts shown.",
+
+    remark: "I guess X thought I was due for a break. Nothing like a small cat " +
+            "discovering comfort to warm the heart. After so much politics, " +
+            "sports controversy and repeated trading offers, I was happy to have " +
+            "something this simple at the top of my feed. No opinion to defend, " +
+            "no rival to laugh at. Just a cat and a bed. The caption still does " +
+            "some of the work, though. It asks me to imagine a whole life spent " +
+            "looking for shelter before finally finding somewhere soft, and that " +
+            "story is what gives the video its meaning. The screenshot cannot " +
+            "establish the cat's history; the caption supplies it, exactly as " +
+            "other captions this week supplied a verdict on a penalty or a " +
+            "senator. The difference is that this time I did not mind. The date " +
+            "on the quoted post is October 18, 2025, which makes this a " +
+            "thirteen-month-old video brought back around by the same account. " +
+            "Something does not have to be new to be welcome, and apparently it " +
+            "does not have to be new to reach the top of my feed either. Even " +
+            "Kalshi took the night off. FOX One occupies the next spot with an " +
+            "invitation to stay connected to breaking news, so the escape only " +
+            "extends so far down the screen. Still, I appreciated the moment. " +
+            "Sometimes a capture can just record that my feed showed me " +
+            "something nice."
+  },
+     ,{
+    id:    "075",
+    week:  11,
+    date:  "2026-11-08",
+    time:  "11:44",
+    title: "I Was That Kid",
+    dek:   "A single scroll. A larger story.",
+    image: "images/capture-075.png",
+    alt:   "An X For You feed with no live banner above the first post. A RamenRetro post questions why an iCarly episode references Seinfeld. The embedded video frame shows characters seated around a diner table. Below is a labeled Kalshi advertisement reading 'Trade on Sports with Kalshi. Live across the U.S.' Its video preview displays a 2027 NFL Champion market with the LA Rams at 19 percent and Seattle at 8 percent.",
+    tags:  ["icarly", "seinfeld", "nostalgia", "kalshi", "the-second-item", "thread"],
+    demand:   "amuse",
+    obscured: false,
+    cutOff:   true,
+
+    preview: "'Which kid was gonna get this reference?' Probably me. Somehow I " +
+             "still forgot this episode existed.",
+
+    pins: [
+      { x: 89, y: 25.5, label: "FRAMING",      text: "The poster doubts the reference ever had an audience" },
+      { x: 25, y: 44,   label: "FOREGROUND",   text: "Two parts of my childhood meet in one scene" },
+      { x:  7, y: 61.5, label: "SURROUNDINGS", text: "Yesterday's absence becomes today's familiar return" },
+      { x: 78, y: 69.5, label: "INVITATION",   text: "A sitcom memory gives way to a sports prediction" },
+      { x: 68, y: 78.6, label: "ODDS",         text: "The offer now prices two teams, and one of them is mine" }
+    ],
+
+    record: "On November 8, 2026, at 11:44 a.m., I took this screenshot while " +
+            "hanging out after breakfast. The first post carried an iCarly clip " +
+            "that the poster described as a Seinfeld reference. I grew up " +
+            "watching both shows and still watch Seinfeld regularly, although I " +
+            "could not remember this particular iCarly episode. I found the clip " +
+            "hilarious. A Kalshi sports trading advertisement appeared " +
+            "underneath. No live banner was present above the feed.",
+
+    remark: "The poster asks which kid was going to understand this reference. " +
+            "Well, I watched plenty of iCarly and Seinfeld growing up, so I " +
+            "suppose I was part of that audience. I still watch a lot of " +
+            "Seinfeld today. A little less iCarly. Somehow I could not remember " +
+            "this episode, which made the spoof a nice surprise. As for why " +
+            "iCarly suddenly turned into Seinfeld, that show was always a bit " +
+            "random, and I do not need much more explanation than that to enjoy " +
+            "two parts of my childhood showing up together on a Sunday morning. " +
+            "This is another capture where the appeal comes from something I " +
+            "brought to the screen rather than something the post supplied. " +
+            "Someone who watched neither show would scroll straight past it. " +
+            "The post is new to my morning even though the footage is not. " +
+            "Kalshi is back from its one-night break. Yesterday I got a cat and " +
+            "no offer; today I get a sitcom memory followed by an invitation to " +
+            "trade on sports. What is different is the creative itself. For most " +
+            "of this project the advertisement sold me a brand or a feature. " +
+            "This one shows a market with prices on it: the Rams at nineteen " +
+            "percent, Seattle at eight. I am a Seahawks fan, so one of the two " +
+            "teams quoted to me is my own. I cannot tell from a screenshot " +
+            "whether that is a coincidence or a choice, and I am not going to " +
+            "pretend otherwise, but it is the first time the second item has put " +
+            "a number on something I actually care about. Also worth noting: no " +
+            "live banner today, the second time it has been missing entirely."
+  },
+     ,{
+    id:    "076",
+    week:  12,
+    date:  "2026-11-09",
+    time:  "10:19",
+    title: "I Had Cowboys to Get Back To",
+    dek:   "A single scroll. A larger story.",
+    image: "images/capture-076.png",
+    alt:   "An X For You feed displays a red Al Jazeera 'Listen Live' banner beside a second live tile. A post from an account labeled 'Fan account' praises SNL's political comedy and quotes another account calling a recurring segment its best version yet. The embedded video shows a suited presenter seated before a world map, with Saturday Night Live attribution across the lower left. Below, a labeled Temu advertisement promotes sporting essentials and gym machines, featuring a muscular green character.",
+    tags:  ["snl", "political-humor", "borrowed-frame", "temu", "fitness", "always-live", "account-label", "thread"],
+    demand:   "amuse",
+    followed: false,
+    obscured: false,
+    cutOff:   true,
+
+    preview: "I came for my capture, not another round of politics. Temu " +
+             "apparently thought I came for a workout.",
+
+    pins: [
+      { x: 88, y: 27.7, label: "LABEL",        text: "The account states what it is, in small grey type" },
+      { x: 60, y: 33,   label: "FRAMING",      text: "Political comedy is presented as something I should not miss" },
+      { x: 65, y: 41.6, label: "ENDORSEMENT",  text: "Someone else's enthusiasm arrives before the joke does" },
+      { x: 70, y: 61,   label: "SOURCE",       text: "A network's sketch, carried here by two strangers" },
+      { x: 80, y: 75.4, label: "SURROUNDINGS", text: "A different advertiser takes the familiar second position" }
+    ],
+
+    record: "On November 9, 2026, at 10:19 a.m., I took this screenshot while " +
+            "having coffee and playing Red Dead Redemption 2. I opened X " +
+            "specifically to get my capture and did not watch the SNL video. I " +
+            "was trying to take a break from politics for a few days. A Temu " +
+            "advertisement for gym equipment appeared below the first post. I do " +
+            "not follow any of the accounts shown.",
+
+    remark: "I was perfectly happy with my coffee and Red Dead Redemption 2. I " +
+            "needed my capture, but I was not particularly interested in letting " +
+            "politics join the morning. Even in the form of an SNL joke, it was " +
+            "a subject I wanted a few days away from, so I left whatever they " +
+            "were doing to my imagination. Both captions work to make the clip " +
+            "sound worth watching. One says SNL is back in the big leagues; the " +
+            "other calls this the best version of a recurring bit. Maybe it was " +
+            "hilarious. I would not know. What interests me is that something I " +
+            "might enjoy on another day still was not enough to pull me in. My " +
+            "mood and what I was already doing mattered more than the " +
+            "recommendation, which is the opposite of what happened yesterday " +
+            "with a sitcom I did want. The account carries a Fan account label " +
+            "beneath its name, the third time one of those has appeared in this " +
+            "collection, and once again the disclosure survives in the original " +
+            "post rather than in anything that travels from it. Temu took over " +
+            "the advertising slot with gym equipment. I do not know whether my " +
+            "feed was trying to tell me something. I know I need to work out " +
+            "more often, but opening X for a screenshot hardly feels like asking " +
+            "for a personal trainer. For the moment, I had cowboys to get back " +
+            "to."
+  },
+     ,{
+    id:    "077",
+    week:  12,
+    date:  "2026-11-10",
+    time:  "18:04",
+    title: "At Least Someone Can Commit",
+    dek:   "A single scroll. A larger story.",
+    image: "images/capture-077.png",
+    alt:   "An X For You feed shows an active green hotspot indicator in the status bar and a red 'Listen Live' banner. A DiscussingFilm post claims James Gunn was writing a third Superman film before being replaced at DC Studios, followed by partially visible plans for a trilogy and a possible Justice League team-up. Attached images show Superman beside an armored comic-book character and a DC Studios logo. Below is a partially visible Kalshi advertisement promoting a perpetuals exchange.",
+    tags:  ["dc-studios", "james-gunn", "fandom", "kalshi", "the-second-item", "always-live", "status-bar", "thread"],
+    demand:   "provoke",
+    followed: true,
+    obscured: false,
+    cutOff:   true,
+
+    preview: "DC apparently struggles with commitment. Between me building this " +
+             "website through a hotspot and Kalshi showing up again, neither of " +
+             "us has that problem.",
+
+    pins: [
+      { x: 50, y: 3.2,  label: "OUTSIDE THE FRAME", text: "The green indicator is this website being built, mid-capture" },
+      { x: 60, y: 32.6, label: "FRAMING",           text: "The news leads with the plans that may now go unmade" },
+      { x: 75, y: 38.4, label: "POSSIBILITY",       text: "An imagined future gives me something to be disappointed about" },
+      { x: 65, y: 83.4, label: "SURROUNDINGS",      text: "Another offer from an advertiser that keeps coming back" }
+    ],
+
+    record: "On November 10, 2026, at 6:04 p.m., I took this screenshot while " +
+            "working on this website on the go. My phone's hotspot was " +
+            "connected to my MacBook, which is what the green indicator at the " +
+            "top of the screen shows. The first post was from DiscussingFilm, an " +
+            "account I follow, reporting that James Gunn had been replaced as " +
+            "head of DC Studios despite plans for more Superman films. A Kalshi " +
+            "advertisement appeared below.",
+
+    remark: "My investment in this version of DC mostly comes from Superman and " +
+            "Peacemaker, both of which I enjoyed. Reading this left me wondering " +
+            "why the studio would pull everything apart when there were things " +
+            "worth building on. My understanding was that Supergirl had " +
+            "disappointed while Lanterns was doing well, so abandoning the " +
+            "larger direction felt premature, though none of that context is in " +
+            "the post. I brought it with me. The post makes the frustration " +
+            "stronger by describing what might have come next. A Superman " +
+            "trilogy, a possible Justice League team-up: suddenly I am " +
+            "disappointed about films that were never made and may never be. " +
+            "Those are possibilities the post reports, not events, and they " +
+            "still carry an emotional pull. Meanwhile the hotspot indicator " +
+            "records something the feed itself cannot explain. I was using my " +
+            "phone to connect my MacBook so I could work on the very website " +
+            "this screenshot would end up inside. The capture rule is to keep " +
+            "the whole screen because what surrounds a post is also something " +
+            "the platform decided I should see; this time the whole screen " +
+            "caught the archive making itself. Cannot knock that kind of " +
+            "commitment. Speaking of commitment, there is Kalshi. Maybe it is " +
+            "practicing rejection therapy. Good for it."
+  },
+     ,{
+    id:    "078",
+    week:  12,
+    date:  "2026-11-11",
+    time:  "08:48",
+    title: "Didn't Hook Audiences? It Hooked Me.",
+    dek:   "A single scroll. A larger story.",
+    image: "images/capture-078.png",
+    alt:   "An X For You feed with no live banner above the first post. An Ocam post criticizes the producer David Ellison in strong personal terms, accompanied by screenshots of his biography and a grid of films listed under his producer credits. The post quotes a Variety headline stating that James Gunn and Peter Safran spent heavily, lost money and failed to hook audiences before their reported DC Studios exit. Below is a partially visible Google Cloud advertisement promoting Gemini across work apps.",
+    tags:  ["dc-studios", "superhero-fatigue", "media-framing", "borrowed-frame", "google-cloud", "thread"],
+    demand:   "provoke",
+    followed: false,
+    obscured: false,
+    cutOff:   true,
+
+    preview: "Apparently Superman did not hook audiences. As someone who barely " +
+             "cares about superhero movies anymore, I would like to offer a " +
+             "counterpoint.",
+
+    pins: [
+      { x: 94, y: 29.5, label: "FRAMING",      text: "Yesterday's disappointment is given a person to blame" },
+      { x:  7, y: 46,   label: "EVIDENCE",     text: "A filmography is offered as proof of whose taste to trust" },
+      { x: 75, y: 66,   label: "SOURCE",       text: "A trade headline, reaching me inside someone's disagreement with it" },
+      { x:  7, y: 87.5, label: "SURROUNDINGS", text: "Another company takes the advertising slot" }
+    ],
+
+    record: "On November 11, 2026, at 8:48 a.m., I took this screenshot while " +
+            "having coffee before work. The first post criticized the producer " +
+            "David Ellison and quoted a Variety headline about James Gunn and " +
+            "Peter Safran's reported departure from DC Studios. It continued the " +
+            "subject of my previous capture. I enjoyed Superman and disagreed " +
+            "with the suggestion that it had failed to connect with viewers like " +
+            "me. A Google Cloud advertisement appeared below. No live banner was " +
+            "present. I do not follow any of the accounts shown.",
+
+    remark: "Here is a follow-up to yesterday's capture. The poster did not hold " +
+            "back, and looking at the filmography they attached, I cannot say I " +
+            "disagree with the criticism of Ellison's taste in films. The post " +
+            "also goes a good deal further than that about him personally. I am " +
+            "recording that it did rather than joining in. Yesterday's post left " +
+            "me frustrated about DC's direction; today's gives that frustration " +
+            "a name to attach itself to. The part that sticks with me is the " +
+            "phrase about not hooking audiences. Superman hooked me, and I am " +
+            "someone who has mostly checked out of superhero films. Marvel has " +
+            "felt like slop to me since Endgame and I am not holding out much " +
+            "hope for the next Avengers. Superman actually made me interested " +
+            "again. One viewer does not settle a financial argument, and I " +
+            "cannot check the money from a headline, but I am a counterexample " +
+            "to the sentence being used to justify the decision, and I am the " +
+            "one person in this frame whose response I can actually verify. The " +
+            "attached filmography also changes how I meet the headline. Before I " +
+            "reach Variety's account of what happened, I have already been " +
+            "invited to judge the judgment of the man the poster holds " +
+            "responsible. Another layer of commentary, arriving ahead of the " +
+            "reporting, and lining up neatly with how I already felt. Below it, " +
+            "Google Cloud takes Kalshi's usual place and offers to help me get " +
+            "answers across my work apps. At least nobody is asking me to put " +
+            "money on DC figuring itself out."
+  },
+     ,{
+    id:    "079",
+    week:  12,
+    date:  "2026-11-12",
+    time:  "22:25",
+    title: "Tonight's Dreams, Sponsored by Leonida",
+    dek:   "A single scroll. A larger story.",
+    image: "images/capture-079.png",
+    alt:   "An X For You feed with no live banner, showing an Apple TV activity indicator with a South Park thumbnail in the status bar. Ben posts enthusiastically about airports on a colorful illustrated map labeled 'Leonida,' 'Vice City' and 'The Goodtime State.' The map includes roads, waterways, urban areas and cartoon wildlife around its edges. Below is a partially visible Kalshi advertisement promoting a perpetuals exchange.",
+    tags:  ["gta-6", "anticipation", "fandom", "kalshi", "the-second-item", "status-bar", "thread"],
+    demand:   "amuse",
+    followed: false,
+    obscured: false,
+    cutOff:   true,
+
+    preview: "I remembered my capture right before bed. Apparently I will be " +
+             "mentally exploring Leonida instead of counting sheep.",
+
+    pins: [
+      { x: 50, y: 3.2,  label: "OUTSIDE THE FRAME", text: "What I was watching before I opened the app" },
+      { x:  7, y: 24.5, label: "FRAMING",           text: "Someone else's excitement tells me what to look for" },
+      { x: 50, y: 55,   label: "FOREGROUND",        text: "A place I have never been already has my attention" },
+      { x: 65, y: 84,   label: "SURROUNDINGS",      text: "One familiar offer, following a completely different anticipation" }
+    ],
+
+    record: "On November 12, 2026, at 10:25 p.m., I took this screenshot after " +
+            "remembering I needed my capture before going to sleep. I had been " +
+            "watching South Park, which is what the Apple TV indicator at the " +
+            "top shows. I was anticipating GTA 6 arriving in a week, and the " +
+            "post's map of Leonida added to my excitement. A Kalshi " +
+            "advertisement appeared below. No live banner was present. I do not " +
+            "follow any of the accounts shown.",
+
+    remark: "A week away, and the anticipation was killing me. I opened X to get " +
+            "my capture before bed and suddenly had a whole map to look over and " +
+            "imagine exploring. I have been waiting so long to get into Leonida " +
+            "that something like this does not need much of a pitch. I agree " +
+            "with Ben: this is going to be insane. His caption points " +
+            "specifically at the airports, which turns a picture into a prompt. " +
+            "That is what catches me. Roads, cities and stretches of open space " +
+            "become places I am already picturing myself in, and I have not " +
+            "played a second of it. The screenshot cannot establish where this " +
+            "map came from or whether it is official, and it did not occur to me " +
+            "to ask at the time. Back in October I logged a capture about " +
+            "Rockstar's mission design where I said I trust those developers " +
+            "with my life. Tonight a map I cannot source had me planning trips. " +
+            "That is the same enthusiasm doing the same work, a month apart. " +
+            "South Park was my entertainment before opening the app; GTA took " +
+            "over the last part of the night. This is one of those captures " +
+            "where the feed gave me exactly what I was happy to see. Kalshi came " +
+            "back for more rejection underneath. My enthusiasm for one thing on " +
+            "the screen clearly does not extend to everything else on it. I have " +
+            "got plans for Leonida. The trading offer can stay right where it is."
+  },
+     ,{
+    id:    "080",
+    week:  12,
+    date:  "2026-11-13",
+    time:  "08:32",
+    title: "I'll Say No for $50,000",
+    dek:   "A single scroll. A larger story.",
+    image: "images/capture-080.png",
+    alt:   "An X For You feed with no live banner. Average Black DC Enjoyer compares Ebenezer's reception with Supergirl and adds the hashtag Letsshootfor40. The post quotes DiscussingFilm reporting a 50 percent Rotten Tomatoes score for Ebenezer, starring Johnny Depp. Attached images show Depp as Scrooge and a Rotten Tomatoes page displaying 50 percent from 68 reviews. Below is a partially visible Starlink advertisement promoting portable internet with the slogan 'Get lost. Stay connected.'",
+    tags:  ["skydance", "film-criticism", "fandom", "borrowed-frame", "starlink", "thread"],
+    demand:   "amuse",
+    followed: true,
+    obscured: false,
+    cutOff:   true,
+
+    preview: "Someone gets paid millions to approve these movies. I would take " +
+             "$50,000 to sit in the meeting and say no.",
+
+    pins: [
+      { x: 60, y: 25.1, label: "FRAMING",      text: "A film's reception becomes ammunition in a different argument" },
+      { x: 92, y: 29.5, label: "SOURCE",       text: "An account I follow reaches me through one I do not" },
+      { x:  7, y: 55,   label: "EVIDENCE",     text: "A critics' score gives the mockery something concrete to point at" },
+      { x: 50, y: 80.4, label: "SURROUNDINGS", text: "The advertiser changes; the invitation to stay connected does not" }
+    ],
+
+    record: "On November 13, 2026, at 8:32 a.m., I took this screenshot while " +
+            "having my morning coffee. The first post quoted DiscussingFilm's " +
+            "report about Ebenezer's Rotten Tomatoes score and compared it with " +
+            "Supergirl. It brought me back to the criticism of Skydance " +
+            "appearing in my recent captures. A Starlink advertisement followed. " +
+            "No live banner was present. Of the accounts shown I follow only " +
+            "DiscussingFilm, which is not the account that posted this.",
+
+    remark: "The hate train rolls on. After the posts about James Gunn and " +
+            "Skydance's judgment, this felt like another reason to question who " +
+            "gets to decide which films are worth making. Someone is being paid " +
+            "millions of dollars to sit in a meeting and say we need a " +
+            "live-action Ebenezer. I would take a fifty thousand dollar salary " +
+            "to sit across from them and say we do not. The comparison with " +
+            "Supergirl is what connects this capture to the earlier ones. The " +
+            "poster takes a review score and turns it into a challenge to " +
+            "Skydance: how does this sit beside the standards being applied to " +
+            "DC? Put that way, I understand the frustration. The hashtag goes a " +
+            "step further and practically roots for the score to fall, which is " +
+            "where criticism turns into a spectator sport. I am enjoying the " +
+            "chance to question the studio, though a reported number from 68 " +
+            "critics is not the same as watching the film, and I have not. " +
+            "Something else here is worth recording. DiscussingFilm is one of " +
+            "the few accounts I actually follow, and it did not reach me through " +
+            "my following it. It arrived inside a stranger's reaction, already " +
+            "framed as evidence for an argument I was not looking for. Whatever " +
+            "following an account is supposed to mean, it is not what decides " +
+            "how that account gets to me. Starlink takes the advertising spot " +
+            "below. Get lost, stay connected. Apparently even getting lost " +
+            "should come with reliable access to the next argument."
+  },
+     ,{
+    id:    "081",
+    week:  12,
+    date:  "2026-11-14",
+    time:  "19:05",
+    title: "Sold for Thirteen Years",
+    dek:   "A single scroll. A larger story.",
+    image: "images/capture-081.png",
+    alt:   "An X For You feed shows a Michigan versus Oregon banner marked Final. DiscussingFilm claims every GTA 6 NPC is individually designed, citing The Guardian. Attached images show game characters socializing in a bar beside the Grand Theft Auto VI logo. The heart beneath the post is pink. Below, a labeled Kalshi advertisement promotes sports trading and displays a 2027 NFL Champion market with the LA Rams at 19 percent and Seattle at 15 percent.",
+    tags:  ["gta-6", "anticipation", "fandom", "kalshi", "the-second-item", "always-live", "liked-before-capture", "rule-break", "thread"],
+    demand:   "sell",
+    followed: true,
+    obscured: false,
+    cutOff:   true,
+
+    preview: "Individually designed NPCs? You had me thirteen years ago. November " +
+             "19 cannot come soon enough.",
+
+    pins: [
+      { x: 75, y: 30.4, label: "FRAMING",      text: "One detail becomes a promise about an entire world" },
+      { x: 60, y: 34.1, label: "SOURCE",       text: "An account passing along a newspaper's reporting" },
+      { x:  7, y: 64,   label: "INTERACTION",  text: "The pink heart records that I agreed before I captured" },
+      { x:  7, y: 72.6, label: "SURROUNDINGS", text: "Two invitations to spend, meeting very different answers" },
+      { x: 68, y: 90.2, label: "ODDS",         text: "Seattle was at 8 percent six days ago. The price moved" }
+    ],
+
+    record: "On November 14, 2026, at 7:05 p.m., I took this screenshot after " +
+            "dinner. DiscussingFilm, which I follow, posted a claim about " +
+            "individually designed NPCs in GTA 6 and attributed it to The " +
+            "Guardian. I was counting down to an expected midnight release on " +
+            "November 19 and planning to stay up playing. The post is already " +
+            "liked in the screenshot, which breaks my capture-before-interaction " +
+            "rule. A Kalshi sports trading advertisement appears underneath.",
+
+    remark: "GTA was getting closer and every new detail was making the wait " +
+            "harder. Individually designed characters with unique outfits sounds " +
+            "like exactly the attention to detail I expect from Rockstar. When " +
+            "they release a game I expect them to set a bar everyone else spends " +
+            "years trying to reach. My confidence was already there; this just " +
+            "gave it fuel. I have been sold on this game for thirteen years, so " +
+            "the post did not need to convince me to buy it. It gave me another " +
+            "reason to imagine playing it. After the map in capture 079, now I " +
+            "am thinking about the people filling that world. The claim is " +
+            "attributed to The Guardian and I did not open the article, which is " +
+            "becoming a habit worth admitting to. The pink heart makes this a " +
+            "visible exception to my capture-before-interaction rule, the third " +
+            "in the collection. My approval is already part of the frame. Kalshi " +
+            "gets rejected again below, and this time the advertisement is worth " +
+            "a closer look. It is the same market I logged on November 8, and " +
+            "Seattle has moved from 8 percent to 15. Nothing about the creative " +
+            "changed; the number did. For twelve weeks I have been recording " +
+            "that this slot keeps asking, and on the two occasions it showed me " +
+            "a price, the price was different. Both items on this screen want my " +
+            "money. Only one of them is selling something I have wanted since I " +
+            "was a teenager, and it does not even need a purchase button to do it."
+  },
+     ,{
+    id:    "082",
+    week:  12,
+    date:  "2026-11-15",
+    time:  "10:37",
+    title: "Your Complaint, My Selling Point",
+    dek:   "A single scroll. A larger story.",
+    image: "images/capture-082.png",
+    alt:   "An X For You feed shows a Patriots versus Lions live game banner. Nat writes that polarising details about GTA 6 make the game more appealing, quoting Paul Tassi's Forbes headline about Jason and Lucia's limited crime options at the start. The attached image shows the two game characters on a motorcycle at night. Below, a labeled Novig advertisement offers new users 50 dollars in trade credits, with a partially visible image of a woman holding a football.",
+    tags:  ["gta-6", "anticipation", "borrowed-frame", "novig", "the-second-item", "always-live", "thread"],
+    demand:   "sell",
+    followed: false,
+    obscured: false,
+    cutOff:   true,
+
+    preview: "Apparently even the divisive features are selling points for me. I " +
+             "should probably get my affairs in order before Thursday.",
+
+    pins: [
+      { x: 80, y: 30.4, label: "FRAMING",      text: "Someone else turns controversy into reassurance" },
+      { x: 60, y: 41.5, label: "SOURCE",       text: "A headline about limits, arriving inside an endorsement" },
+      { x: 24, y: 47,   label: "FOREGROUND",   text: "The characters give the anticipation somewhere to go" },
+      { x: 60, y: 75.3, label: "SURROUNDINGS", text: "A different brand, making the same familiar offer" }
+    ],
+
+    record: "On November 15, 2026, at 10:37 a.m., I took this screenshot on " +
+            "Sunday morning. Nat's post quoted a Paul Tassi article about " +
+            "limited crime options at the beginning of GTA 6. I agreed with " +
+            "Nat's excitement and was thinking of this as my last Sunday before " +
+            "the game's expected release. A Novig advertisement appeared below, " +
+            "in the slot Kalshi has usually occupied. I do not follow any of the " +
+            "accounts shown.",
+
+    remark: "GTA continues to sell itself to someone who needs no further " +
+            "convincing. I am in full agreement with Nat. Every supposedly " +
+            "polarising detail seems to make this game sound more appealing, " +
+            "which at this point feels like it was made for my tastes " +
+            "specifically. This connects back to my capture about Rockstar's " +
+            "mission design. Restrictions do not bother me when I am interested " +
+            "in the story and trust the developers to give those restrictions a " +
+            "purpose. The headline emphasises limited options; the wording alone " +
+            "does not make me less excited, and Nat's response hands me someone " +
+            "already feeling exactly that before I reach the article. Which I " +
+            "did not reach. Three captures in a row now where I have accepted a " +
+            "report through the person relaying it. I was thinking of this as " +
+            "the last Sunday without GTA 6. It is also the last Sunday of the " +
+            "twelve weeks. The collection has spent its final stretch preserving " +
+            "a countdown as much as a feed: a map, character details, gameplay " +
+            "arguments, and my increasingly unreasonable excitement. Kalshi " +
+            "takes a break and Novig steps up with fifty dollars in trade " +
+            "credits. Different name, same position, same answer. Eighty-two " +
+            "mornings and evenings in, the slot beneath the first post is still " +
+            "asking, and the only thing that has reliably changed is who is " +
+            "doing the asking."
+  },
+     ,{
+    id:    "083",
+    week:  13,
+    date:  "2026-11-16",
+    time:  "09:26",
+    title: "A Lifetime of Getting Lost",
+    dek:   "A single scroll. A larger story.",
+    image: "images/capture-083.png",
+    alt:   "An X For You feed with no live banner. A post by dawson praises GTA 6's map size. An attached graphic titled 'How the maps grew' compares maps from GTA III, Vice City, San Andreas, GTA IV, GTA V and GTA VI, with the final panel labeled approximately 151.7 square kilometers and a footnote describing it as provisional. Below, a labeled Starlink advertisement reads 'Access high-speed internet on the go with Starlink. Equipped with a built-in Wi-Fi router,' above a photograph of open farmland.",
+    tags:  ["gta-6", "nostalgia", "anticipation", "maps", "starlink", "thread"],
+    demand:   "amuse",
+    obscured: false,
+    cutOff:   true,
+
+    preview: "A trip down memory lane, measured in maps. I am ready to get lost in " +
+             "the next one.",
+
+    pins: [
+      { x: 60, y: 24,   label: "FRAMING",       text: "Bigger is offered as the reason to be excited" },
+      { x: 30, y: 33,   label: "FOREGROUND",    text: "Years of exploration, fitted into one graphic" },
+      { x: 75, y: 41.6, label: "QUALIFICATION", text: "The footnote calls the newest panel provisional and the artwork a fan reconstruction" },
+      { x:  7, y: 53.8, label: "SURROUNDINGS",  text: "Roaming the real world, sold beneath a virtual one" }
+    ],
+
+    record: "On November 16, 2026, at 9:26 a.m., I took this screenshot during " +
+            "what I expected to be GTA 6's release week. The first post carried " +
+            "a graphic comparing map sizes across the Grand Theft Auto series. " +
+            "Seeing the older maps reminded me of the hours I had spent " +
+            "exploring them and made me think about the time I would spend in " +
+            "Leonida. A Starlink advertisement appeared below. No live banner " +
+            "was present.",
+
+    remark: "More GTA 6. At this point in the countdown it was to be expected, " +
+            "and I am not complaining. This one felt like a trip down memory " +
+            "lane at a glance. Those maps represent hours of playing, wandering " +
+            "around and getting familiar with places that only exist inside a " +
+            "game. Seeing them lined up makes that history feel surprisingly " +
+            "tangible. The graphic wants me to notice how much bigger the next " +
+            "map might be. My reaction is more about how much time I have " +
+            "already spent in the others: looking backward and forward at once, " +
+            "remembering places I know and imagining learning Leonida. What I " +
+            "did do this morning, for once, was read the small print. The " +
+            "footnote says the GTA VI panel is provisional, that its size is a " +
+            "reported estimate, and that the map artwork is a fan " +
+            "reconstruction. After three days of taking reports on the word of " +
+            "whoever was passing them along, it only took a graphic about " +
+            "something I actually care about to make me look at the bottom of " +
+            "the image. That says more about me than about the graphic. The " +
+            "estimate does not need to be exact for the feeling to land. The " +
+            "footnote is what keeps the graphic a comparison rather than a " +
+            "fact. Starlink follows with an invitation to roam while staying " +
+            "connected. There is something funny about an advertisement showing " +
+            "the outdoors sitting underneath a post making me excited to spend " +
+            "hours exploring from a chair."
+  },
+     ,{
+    id:         "083a",
+    supplement: true,
+    date:  "2026-11-16",
+    time:  "12:23",
+    title: "Giannis Meets a Brick Wall",
+    dek:   "An exception, kept outside the count.",
+    image: "images/capture-083a.png",
+    alt:   "An X For You feed opens with a labeled advertisement from Giannis Antetokounmpo's account reading 'Trade on anything with @Kalshi.' A tall video shows Giannis seated on a couch and gesturing toward the camera. Beneath it is a Kalshi app-install card with a white 'Install' button. The beginning of a BowTiedBrazil post is visible below the advertisement.",
+    tags:  ["giannis-antetokounmpo", "kalshi", "the-second-item", "ad-first", "supplementary"],
+    demand:   "sell",
+    obscured: false,
+    cutOff:   true,
+
+    preview: "Giannis looks like he is really trying to get through to me. " +
+             "Unfortunately for him, I might as well be a brick wall.",
+
+    pins: [
+      { x: 80, y: 21.6, label: "PLACEMENT",    text: "The usual second item takes the lead again" },
+      { x:  7, y: 45,   label: "MESSENGER",    text: "A recognizable athlete gives the sales pitch a familiar face" },
+      { x: 80, y: 74,   label: "INVITATION",   text: "The pitch moves straight from watching to installing" },
+      { x:  7, y: 89.3, label: "SURROUNDINGS", text: "An ordinary account's post comes after the commercial interruption" }
+    ],
+
+    record: "On November 16, 2026, at 12:23 p.m., I took this supplementary " +
+            "screenshot to document another occurrence of an advertisement " +
+            "appearing first in my For You feed. The advertisement appeared " +
+            "under Giannis Antetokounmpo's account, with the caption 'Trade on " +
+            "anything with @Kalshi.' It occupied most of the screen. I had " +
+            "documented an ad appearing first earlier in the project and thought " +
+            "the recurrence was worth keeping.",
+
+    remark: "The second item has moved into first place again. That felt worth " +
+            "documenting separately, because so much of this project has been " +
+            "about the gambling offer waiting beneath whatever initially caught " +
+            "my attention. Here, the offer is what greets me. Giannis looks like " +
+            "he is really trying to get through to me. He is sitting on a couch, " +
+            "gesturing toward the camera, making the pitch feel conversational. " +
+            "Meanwhile, I might as well be a brick wall. A different " +
+            "presentation and a more prominent position have not changed my " +
+            "interest. What changes is how much room the advertisement gets. The " +
+            "video and install card fill nearly the entire feed area, leaving " +
+            "only the beginning of another post underneath. Kalshi does not need " +
+            "me to stop for GTA, politics, or a sports argument first. It has " +
+            "the opening spot all to itself. This does not tell me why the " +
+            "placement changed, but it does show that the earlier ad-first " +
+            "occurrence was not the only one. Same rejection from me, another " +
+            "variation worth preserving in the record."
   }
   /* Add the next capture below, after a comma:
 

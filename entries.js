@@ -4092,6 +4092,266 @@ var CAPTURES = [
             "placement changed, but it does show that the earlier ad-first " +
             "occurrence was not the only one. Same rejection from me, another " +
             "variation worth preserving in the record."
+  },
+     ,{
+    id:    "084",
+    week:  13,
+    date:  "2026-11-17",
+    time:  "22:33",
+    title: "One Last \u201CBefore GTA 6\u201D",
+    dek:   "A single scroll. A larger story.",
+    image: "images/capture-084.png",
+    alt:   "An X For You feed with a live banner showing POR vs MIN, Q4 0:08. A post by zizo, reposted by chimpanzini bananini, reads 'This is probably the funniest way to end this decade long running joke.' It quotes a post by Seckc replying to @thegameawards that reads 'GTA 6 nominated for GOTY before GTA 6,' above a GIF of CJ from Grand Theft Auto: San Andreas standing in a bedroom. A labeled Kalshi advertisement appears below, reading 'Trade on Sports with Kalshi. Live across the U.S.' with a partially visible 2027 NFL Champion graphic. The clock reads 22:33 and the battery is at 18 percent.",
+    tags:  ["gta-6", "nostalgia", "borrowed-frame", "kalshi", "the-second-item", "always-live"],
+    demand:   "amuse",
+    obscured: false,
+    cutOff:   true,
+
+    preview: "Somehow, a \u201Cbefore GTA 6\u201D joke actually got me emotional. " +
+             "Kalshi is still working on its ending.",
+
+    pins: [
+      { x: 70, y: 25.9, label: "ROUTE",      text: "Someone I follow brings the joke into my feed" },
+      { x: 70, y: 32.5, label: "FRAMING",    text: "A punchline becomes a farewell to years of waiting" },
+      { x: 88, y: 41.5, label: "PAYOFF",     text: "The game finally becomes the subject of its own waiting joke" },
+      { x: 50, y: 79.5, label: "REPETITION", text: "One running joke ends while another keeps going" }
+    ],
+
+    record: "On November 17, 2026, at 10:33 p.m., I took this screenshot just " +
+            "before bed. I actually got emotional reading the post. I follow the " +
+            "account that reposted it, chimpanzini bananini, but none of the " +
+            "other accounts shown. A live banner carried an NBA game, Portland " +
+            "against Minnesota, with eight seconds left in the fourth quarter. " +
+            "My phone was at 18 percent. I need to charge it.",
+
+    remark: "This is without a doubt the best way to end the \u201Cbefore GTA " +
+            "6\u201D joke. After years of watching people use that phrase for " +
+            "just about everything, the punchline finally turns back on the game " +
+            "itself. I agree with zizo. I do not think you could write a better " +
+            "ending. What caught me off guard was actually getting emotional " +
+            "about it. It is a stupid internet joke, but it belongs to a very " +
+            "long stretch of waiting. These last few captures have been full of " +
+            "maps, details, and reasons to get excited. This one made me stop " +
+            "and think about that wait coming to an end. It feels like the end " +
+            "of an era, which is a ridiculous amount of feeling to get from a " +
+            "post with a CJ GIF. Here we are. Sometimes the internet gives me " +
+            "something genuinely funny, and someone I follow passing it along is " +
+            "all it takes. The nomination arrives inside the joke. The " +
+            "screenshot does not show the award listing or the category, so I am " +
+            "taking the premise on the post's word, the way I have taken most " +
+            "things this week. Then there is Kalshi underneath, still committed " +
+            "to a joke that apparently has no ending. One more offer, one more " +
+            "rejection. Now let me charge my phone."
+  },
+     ,{
+    id:    "085",
+    week:  13,
+    date:  "2026-11-18",
+    time:  "11:32",
+    title: "I Guess We\u2019ll Never Know",
+    dek:   "A single scroll. A larger story.",
+    image: "images/capture-085.png",
+    alt:   "An X For You feed with an Al Jazeera English live banner at the top. Bernardo Godinho posts a GIF of Kanye West at a microphone with one arm raised, captioned '... I guess we'll never know.' Beneath it is a quoted post by z4c7, dated 10/2/26, reading 'I don't mean this in a mean-spirited or \u201CI'm trying to be different\u201D kind of way but genuine question what if GTA VI deadass just sucks. What happens then?' Below is a partially visible NFL post reading 'Joe Burrow, handshake emoji, Baker Mayfield' above a stadium photograph. The clock reads 11:32.",
+    tags:  ["gta-6", "anticipation", "borrowed-frame", "reviews", "fandom", "always-live"],
+    demand:   "amuse",
+    followed: false,
+    obscured: false,
+    cutOff:   true,
+
+    preview: "What if GTA 6 sucks? After the review I just watched, I am " +
+             "comfortable leaving that one unanswered.",
+
+    pins: [
+      { x:  7, y: 42,   label: "RESPONSE",     text: "A reaction GIF says everything the poster wants to say" },
+      { x:  7, y: 56,   label: "ABSENCE",      text: "The reviews that make this joke land are outside the frame" },
+      { x: 80, y: 67.6, label: "SETUP",        text: "Earlier uncertainty becomes today's punchline" },
+      { x: 80, y: 77,   label: "SURROUNDINGS", text: "Football follows without the usual gambling invitation" }
+    ],
+
+    record: "On November 18, 2026, at 11:32 a.m., I took this screenshot during " +
+            "a break from playing drums. The GTA 6 reviews were out, and IGN's " +
+            "review had sent my excitement through the roof. I was expecting to " +
+            "play in a little over twelve hours. A live banner carried Al " +
+            "Jazeera English. I do not follow any of the accounts shown.",
+
+    remark: "I do not think I will ever forget the first minute of IGN's GTA 6 " +
+            "review. I had already spent these last few captures explaining how " +
+            "excited I was, and somehow that opening still found another level. " +
+            "The review ended with the reviewer saying he was in awe and calling " +
+            "it the greatest video game he had ever played. That is quite a " +
+            "thing to hear when you are a little over twelve hours away from " +
+            "playing it yourself. That is the context I brought to this post. " +
+            "Without it, this is just someone answering an old question with a " +
+            "GIF. For me, it perfectly matched the mood. What if GTA 6 sucks? I " +
+            "guess we will never know. Obviously, I had not played it yet. The " +
+            "experience was still someone else's, and I was taking their " +
+            "enthusiasm into my own expectations. But at that moment, during a " +
+            "break from drums, I was not interested in tempering anything. The " +
+            "wait was almost over, the reviews were everything I wanted to hear, " +
+            "and there was nothing left to do but get through the day. Above all " +
+            "of it sat Al Jazeera English, the same channel that was docked " +
+            "there on the first three days of this project. I have still never " +
+            "opened it. Even the second item gave me a break. Just football. No " +
+            "gambling offer required."
+  },
+     ,{
+    id:    "086",
+    week:  13,
+    date:  "2026-11-19",
+    time:  "22:06",
+    title: "Grandma Didn\u2019t Have to Buy This One",
+    dek:   "A single scroll. A larger story.",
+    image: "images/capture-086.png",
+    alt:   "An X For You feed with a live banner showing IND vs HOU, Q4 0:17. A post by SLBysusparidas carries a caption of emoji and the hashtag #GTAIV above a game clip in which a cartoon hippo has been edited onto the screen of an in-game phone held up while driving along a beachfront. Beneath the clip is a quoted post from Green Screen Videos by Murdoink reading 'Grand Theft Auto VI phone green screen + tracking pattern' with a link and a video thumbnail of the same phone showing a plain green screen. Below is a partially visible NFL post reading 'Jadeveon Clowney still got it.' and 'INDvsHOU on Prime, Stream on @NFLPlus' above a field photograph. The clock reads 22:06.",
+    tags:  ["gta-6", "release-day", "remix", "nostalgia", "borrowed-frame", "always-live"],
+    demand:   "amuse",
+    followed: false,
+    obscured: false,
+    cutOff:   true,
+
+    preview: "I was sixteen when my grandma bought me GTA 5. Now I am finally " +
+             "playing GTA 6, and the internet has already put a cartoon hippo on " +
+             "its phone screen.",
+
+    pins: [
+      { x: 70, y: 28.2, label: "FRAMING",      text: "Emoji and a hashtag leave the video to deliver the punchline" },
+      { x:  7, y: 40,   label: "REMIX",        text: "The long-awaited game immediately becomes material for a joke" },
+      { x: 80, y: 66,   label: "SOURCE",       text: "The tools for making the joke travel with the finished version" },
+      { x: 80, y: 78,   label: "SURROUNDINGS", text: "Another live event continues alongside my personal main event" }
+    ],
+
+    record: "On November 19, 2026, at 10:06 p.m., I took this screenshot after " +
+            "spending the day playing GTA 6. I had stayed up playing until 4 " +
+            "a.m. the night before, and my girlfriend made it until 2 a.m. She " +
+            "took the day off work to hang out with me. I was sixteen when GTA 5 " +
+            "came out, and my grandma had to buy it for me. A live banner " +
+            "carried an NFL game, Indianapolis against Houston, with seventeen " +
+            "seconds left in the fourth quarter. I do not follow any of the " +
+            "accounts shown.",
+
+    remark: "It is here, and it is amazing. After all the waiting, actually " +
+            "sitting down and playing felt like a dream. My girlfriend stayed up " +
+            "with me until 2 a.m., and I kept going until four. She even took " +
+            "off work to hang out with me for the day. That is commitment. " +
+            "Meanwhile, the internet wasted absolutely no time making jokes. The " +
+            "quoted post even includes the green-screen template, so the next " +
+            "person can put whatever they want on that phone. I am finally " +
+            "exploring this world, and everyone else is already finding ways to " +
+            "mess with it. Fair enough. The hashtag on the post reads #GTAIV " +
+            "rather than VI, and I cannot tell from the frame whether that is a " +
+            "mistake or part of the joke. What the screenshot cannot really " +
+            "capture is how much time this release represents to me. I was " +
+            "sixteen when GTA 5 came out. My grandma had to buy it because I was " +
+            "not old enough. So much has changed since then, and now this game I " +
+            "spent years imagining is something I can actually play. The last " +
+            "several captures have been a countdown. This one comes after I " +
+            "finally got there. I do not think I will ever forget what those " +
+            "first hours felt like, or getting to share them with my girlfriend."
+  },
+     ,{
+    id:    "087",
+    week:  13,
+    date:  "2026-11-20",
+    time:  "08:20",
+    title: "They Made Leonida. I Needed Coffee.",
+    dek:   "A single scroll. A larger story.",
+    image: "images/capture-087.png",
+    alt:   "An X For You feed with no live banner. A navigation indicator at the top of the phone shows a right turn in 150 feet. GTA 6 Info posts 'Rockstar Games employees gather outside Rockstar North to celebrate the launch of Grand Theft Auto VI.' above a photograph of a group standing on stone steps beneath the Rockstar North sign and a large illustration of Lucia and Jason on the building facade. Below is a labeled Kalshi advertisement reading 'A new way to invest in popular stocks. Now you can invest in stocks by trading on whether...' with its image cut off. The clock reads 08:20.",
+    tags:  ["gta-6", "developers", "fandom", "kalshi", "the-second-item", "status-bar"],
+    demand:   "amuse",
+    obscured: false,
+    cutOff:   true,
+
+    preview: "Imagine finishing something this massive and finally watching " +
+             "people experience it. Meanwhile, I am outside Price Chopper " +
+             "getting coffee so I can get back to playing.",
+
+    pins: [
+      { x: 65, y: 5.7,  label: "CONTEXT",      text: "A trace of my coffee run remains above the feed" },
+      { x:  7, y: 24.7, label: "FRAMING",      text: "A workplace photograph becomes a celebration of years of work" },
+      { x:  7, y: 45,   label: "PEOPLE",       text: "The attention shifts from the game to the people who made it possible" },
+      { x:  7, y: 86.5, label: "SURROUNDINGS", text: "Kalshi returns with a different subject for the same invitation" }
+    ],
+
+    record: "On November 20, 2026, at 8:20 a.m., I took this screenshot in the " +
+            "parking lot outside Price Chopper. I needed coffee and was looking " +
+            "forward to getting back to my recliner and GTA 6. Navigation " +
+            "directions were still visible at the top of my phone screen. No " +
+            "live banner was present.",
+
+    remark: "The geniuses. I have always wondered what it must feel like to be " +
+            "a developer after a game of this magnitude finally releases. You " +
+            "spend years working on something, and then suddenly people " +
+            "everywhere are spending their days exploring it. There has to be " +
+            "an unbelievable mix of pride, relief, and exhaustion. After " +
+            "spending so much time anticipating GTA 6 and finally getting to " +
+            "play it, it was nice to see a post celebrating the people behind " +
+            "it. I keep saying that Rockstar sets the bar, but photographs like " +
+            "this put actual faces to that name. The post is what tells me who " +
+            "these people are; the frame does not say who did what, or when the " +
+            "photograph was taken. Someone had to build all the things I have " +
+            "been stopping to admire. These people helped make an experience I " +
+            "already know I am going to remember. Meanwhile, my contribution to " +
+            "the morning was a coffee run. I was outside Price Chopper, ready " +
+            "to get what I needed and return to the recliner. They made the " +
+            "game. I was doing my best to clear my schedule for it. Kalshi was " +
+            "waiting underneath, too. Apparently, we are talking about stocks " +
+            "now. Still no."
+  },
+     ,{
+    id:    "088",
+    week:  13,
+    date:  "2026-11-21",
+    time:  "21:16",
+    title: "Zero Out of Ten, Apparently",
+    dek:   "A single scroll. A larger story.",
+    image: "images/capture-088.png",
+    alt:   "An X For You feed with an Al Jazeera English live banner at the top. BrokenGamezHDR posts 'Requiring some type of proof of purchase to leave a user review been something needed for years. Otherwise user reviews mean nothing.' The post quotes Dexerto, reading 'GTA 6 and the Zelda: Ocarina of Time remake are getting review-bombed on Metacritic as fans appear to target each other's games' and a truncated line beginning 'Some accounts have rated just two games, givin...' Two game images sit below, one from GTA 6 marked 5.6 in an amber square and one from the Zelda remake marked 9.0 in a green circle. Below is an NFL post captioned 'the mascot' with a crying-laughing emoji, a notice reading 'Video will play after ad,' and a partially visible E*TRADE from Morgan Stanley advertisement in the player. The clock reads 21:16.",
+    tags:  ["gta-6", "review-bombing", "fandom", "borrowed-frame", "e-trade", "always-live"],
+    demand:   "provoke",
+    followed: false,
+    obscured: false,
+    cutOff:   true,
+
+    preview: "Very few things are a ten out of ten. I think even fewer are a " +
+             "zero. Apparently, having the option to respect a woman changes " +
+             "the math.",
+
+    pins: [
+      { x:  7, y: 32.8, label: "PROPOSAL",     text: "Proof of purchase becomes a proposed filter for credible opinions" },
+      { x: 85, y: 44.2, label: "CONFLICT",     text: "Two games become opposing teams in a fight over scores" },
+      { x:  7, y: 58,   label: "FRAMING",      text: "Large numbers make the comparison easier to absorb than the circumstances behind it" },
+      { x: 70, y: 80,   label: "SURROUNDINGS", text: "Advertising becomes a condition of watching the next post" }
+    ],
+
+    record: "On November 21, 2026, at 9:16 p.m., I took this screenshot. By " +
+            "this point I had been reading reactions to GTA 6, including " +
+            "complaints calling it woke slop. I was frustrated by the review " +
+            "bombing and thought requiring proof of purchase sounded " +
+            "reasonable, although I doubted it would stop every troll. A live " +
+            "banner carried Al Jazeera English. I do not follow any of the " +
+            "accounts shown.",
+
+    remark: "Review bombing is one of the dumbest ways I can imagine spending " +
+            "your time. Reading that GTA 6 is woke slop because you have the " +
+            "option to be respectful toward a woman is really quite something. " +
+            "You do not have to like the game. But what are we actually " +
+            "reviewing here? I agree that proof of purchase would be a " +
+            "reasonable place to start, although I am sure the trolls would " +
+            "find a way. Buying something does not automatically make someone " +
+            "interested in discussing it honestly. What gets me is how " +
+            "seriously people take the number. A user score starts becoming " +
+            "something to defend or attack, and suddenly liking one game " +
+            "apparently requires bringing another one down. The side-by-side " +
+            "images practically turn the whole thing into a scoreboard. I am " +
+            "enjoying GTA. Someone else enjoying Zelda does absolutely nothing " +
+            "to interfere with that. The two scores come from the post, not " +
+            "from anything I checked, and the comments I have been reading are " +
+            "not in this frame either. Very few things are a ten out of ten. I " +
+            "think far fewer are a zero. There is a whole scale in between for " +
+            "a reason. Below all this, the NFL offers a mascot video, but " +
+            "E*TRADE gets to speak first. No Kalshi this time, but the " +
+            "commercial interruption is still accounted for."
   }
   /* Add the next capture below, after a comma:
 

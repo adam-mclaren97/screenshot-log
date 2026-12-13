@@ -5005,7 +5005,7 @@ var CAPTURES = [
             "tucked away at the very top of the screen. Kalshi wanted my " +
             "money. I was wondering where my food was. Two minutes away, " +
             "apparently."
-  }
+  },
   /* Add the next capture below, after a comma:
 
   ,{

@@ -4352,6 +4352,659 @@ var CAPTURES = [
             "a reason. Below all this, the NFL offers a mascot video, but " +
             "E*TRADE gets to speak first. No Kalshi this time, but the " +
             "commercial interruption is still accounted for."
+  },
+     ,{
+    id:    "089",
+    week:  13,
+    date:  "2026-11-22",
+    time:  "11:40",
+    title: "How Do You Go Back?",
+    dek:   "A single scroll. A larger story.",
+    image: "images/capture-089.png",
+    alt:   "An X For You feed with a live banner showing a Carolina Hurricanes versus New York Rangers pregame, with a second Al Jazeera tile visible at the right edge. claypot.blue posts '5 is the GTA that is going to/already has aged the worst.' The post quotes Comix by Chloe, reading 'After playing GTAVI for like thirty+ hours so far I genuinely cannot imagine someone like ever going back to play GTAV. Like. Ever lmao.' Below is a labeled FOX One advertisement reading 'Big matchups. Big rivalries. Big Noon Saturday. Stream it LIVE every Saturday, all...' above an image of three college football players bursting through torn fabric, cut off at the bottom. A location arrow and a media playback indicator appear in the status bar. The clock reads 11:40.",
+    tags:  ["gta-6", "nostalgia", "fandom", "borrowed-frame", "fox-one", "always-live"],
+    demand:   "provoke",
+    followed: false,
+    obscured: false,
+    cutOff:   true,
+
+    preview: "In 2013, I could not believe Rockstar got GTA 5 to run on an Xbox " +
+             "360. Thirteen years later, I am having the same conversation " +
+             "about a PS5.",
+
+    pins: [
+      { x: 60, y: 31.5, label: "FRAMING",      text: "One player's reluctance to return becomes a judgment about the entire franchise" },
+      { x:  7, y: 37,   label: "EXPERIENCE",   text: "Thirty-plus hours with the new game inform an opinion about the old one" },
+      { x: 90, y: 41.8, label: "EMPHASIS",     text: "The possibility of returning to GTA 5 is dismissed entirely" },
+      { x:  7, y: 60,   label: "SURROUNDINGS", text: "Another form of entertainment competes for a weekend already spoken for" }
+    ],
+
+    record: "On November 22, 2026, at 11:40 a.m., I took this screenshot during " +
+            "a break from playing GTA 6 all morning. I agreed with both " +
+            "posters. Even before GTA 6 came out, I had found myself returning " +
+            "to GTA 4 more frequently than GTA 5 in recent years. A live banner " +
+            "carried a Hurricanes and Rangers pregame, with a second tile " +
+            "beside it. I do not follow any of the accounts shown.",
+
+    remark: "I have to agree with both of them. Quite frankly, I do not see " +
+            "myself playing another video game for a very long time, let alone " +
+            "going back to GTA 5. Do not get me wrong, when I first played GTA " +
+            "5 in 2013, it blew my mind. I still cannot believe Rockstar " +
+            "managed to get that game running on an Xbox 360. Then again, I am " +
+            "currently trying to figure out how the hell GTA 6 runs on a PS5. " +
+            "That is just what Rockstar does. Interestingly enough, even over " +
+            "the last few years, I found myself going back to GTA 4 more often " +
+            "than GTA 5. There is something to be said about a game retaining " +
+            "its appeal long after its technical accomplishments have been " +
+            "surpassed. The thirty-plus hours belong to the quoted poster, not " +
+            "to me, and both posts are opinions rather than anything the frame " +
+            "can settle. What is particularly funny about this capture is that " +
+            "I took a break from playing GTA 6 to open X and read about how " +
+            "nobody wants to play anything else either. GTA 6 has become the " +
+            "video game to end all video games for me. And selfishly, after " +
+            "spending thirteen years waiting for it, I already cannot wait to " +
+            "see what Rockstar does next."
+  },
+     ,{
+    id:    "090",
+    week:  14,
+    date:  "2026-11-23",
+    time:  "10:23",
+    title: "A Natural in the Role",
+    dek:   "A single scroll. A larger story.",
+    image: "images/capture-090.png",
+    alt:   "An X For You feed with no live banner. Jack posts 'My favorite movie line of the decade maybe' above a quoted post by Sean Semanko containing a muted video: a close-up of a man in round gold glasses and a dark suit, identified in the record as Kevin O'Leary in Marty Supreme. Below, Big Ten Network posts 'Cam Edwards is going to be so good for @MSU_Football' with an explosion emoji, then 'Watch on FS1,' above a football highlight showing Toledo at Michigan State, 0 to 7 in the first quarter. The clock reads 10:23.",
+    tags:  ["marty-supreme", "kevin-oleary", "film", "borrowed-frame", "college-football"],
+    demand:   "amuse",
+    obscured: false,
+    cutOff:   false,
+
+    preview: "I hate Kevin O'Leary. Unfortunately, I also think he was " +
+             "absolutely fantastic in Marty Supreme.",
+
+    pins: [
+      { x: 88, y: 21,   label: "FRAMING",      text: "A personal favorite becomes an invitation to judge the line for myself" },
+      { x:  7, y: 25.6, label: "SOURCE",       text: "Someone else supplies the scene that prompts the praise" },
+      { x: 50, y: 28.3, label: "PERFORMANCE",  text: "The delivery matters more to me than the line itself" },
+      { x: 86, y: 57.5, label: "SURROUNDINGS", text: "College football occupies the space usually reserved for a gambling pitch" }
+    ],
+
+    record: "On November 23, 2026, at 10:23 a.m., I took this screenshot while " +
+            "playing GTA 6. I opened X for my daily capture and was surprised " +
+            "to find something unrelated to the game at the top of my feed. I " +
+            "recognized the scene from Marty Supreme, a movie I thoroughly " +
+            "enjoyed. No live banner was present.",
+
+    remark: "Well, apparently X remembers that I have interests outside of GTA " +
+            "6. I am glad it does, because I needed a reminder of how awesome " +
+            "Marty Supreme is. Do not get me wrong, I hate Kevin O'Leary, but " +
+            "man oh man did he absolutely kill this role. I guess playing an " +
+            "asshole came naturally to him. It is almost difficult for me to " +
+            "give him the credit I think he deserves for this performance. I do " +
+            "not know that I would go as far as calling this my favorite movie " +
+            "line of the decade, but his delivery on just about every line he " +
+            "has in that movie is perfect. I think you could have given the " +
+            "same dialogue to a considerably more accomplished actor and gotten " +
+            "considerably less out of it. The film and the performance are " +
+            "things I am bringing to the frame, not things the frame shows. " +
+            "What is funny about preserving this particular moment as a " +
+            "screenshot is that the very thing I appreciated most about the " +
+            "clip is missing. You can see his expression, but you cannot hear " +
+            "his delivery. And for once, the football underneath is just " +
+            "football."
+  },
+     ,{
+    id:    "091",
+    week:  14,
+    date:  "2026-11-24",
+    time:  "20:58",
+    title: "Who Exactly Is Giving It a 5.7?",
+    dek:   "A single scroll. A larger story.",
+    image: "images/capture-091.png",
+    alt:   "An X For You feed with no live banner. Nathan Strang posts a long argument beginning 'I think \"gamers\" are just getting lazy. I think gamers don't want games anymore they just want sandboxes where they can live out their own game,' truncated at 'Show more.' The post quotes Soma's View, reading 'Game companies don't understand gamers anymore.' and 'Look at GTA 6. Critics gave it a 99 on Metacritic. Players gave it a 5.7. (To be fair, Metacritic does...' above a muted gameplay video of a character swimming in clear shallow water. Below, IGN posts 'Is Mandy really one of GTA 6's most dangerous NPCs, or are we reading too much into the clues?' with a third line cut off. The clock reads 20:58.",
+    tags:  ["gta-6", "review-bombing", "instant-gratification", "fandom", "borrowed-frame"],
+    demand:   "provoke",
+    obscured: false,
+    cutOff:   true,
+
+    preview: "According to Metacritic, players are apparently having a miserable " +
+             "time with GTA 6. I have yet to meet one of them in real life.",
+
+    pins: [
+      { x:  7, y: 28,   label: "FRAMING",      text: "The blame shifts from developers to the expectations of players" },
+      { x: 60, y: 47.2, label: "CONFLICT",     text: "Two different interpretations of what players actually want" },
+      { x:  7, y: 52,   label: "EVIDENCE",     text: "A numerical comparison attempts to speak for an entire audience" },
+      { x:  7, y: 88.5, label: "SURROUNDINGS", text: "The conversation moves from whether the game is good to what might be hiding inside it" }
+    ],
+
+    record: "On November 24, 2026, at 8:58 p.m., I took this screenshot while " +
+            "hanging out with my girlfriend. The discussion surrounding GTA 6's " +
+            "Metacritic user score had returned to my feed. I had already " +
+            "addressed my frustration with review bombing in capture 088. At " +
+            "this point I still had not spoken to anyone in real life who had " +
+            "anything negative to say about the game. No live banner was " +
+            "present.",
+
+    remark: "Well, we are back to discussing Metacritic. I think I have " +
+            "already established how ridiculous I find this whole thing. A " +
+            "fraction of the people who bought the game, assuming some of " +
+            "these people even played it, seem to be dominating the online " +
+            "conversation with negativity surrounding a game that I find " +
+            "nothing short of groundbreaking. I actually agree with Nathan " +
+            "Strang. I do think gamers have gotten lazy. I wonder how much of " +
+            "that has to do with people becoming complacent with GTA Online, " +
+            "where purchasing a Shark Card gives you in-game currency and " +
+            "allows you to bypass a considerable amount of the work. " +
+            "Personally, I enjoy starting with next to nothing and earning my " +
+            "way through a game. Where is the satisfaction in having " +
+            "everything handed to you immediately? The interesting thing about " +
+            "this capture is that both posters are trying to speak on behalf " +
+            "of gamers. I am a gamer, and my experience could not be further " +
+            "removed from the impression that user score gives. The two scores " +
+            "come from the quoted post, and both posts are cut off, so what I " +
+            "am reacting to is the part the feed chose to show me. Anyway, I " +
+            "will continue enjoying the game. IGN follows up with a " +
+            "considerably more pressing issue concerning Mandy, who seemingly " +
+            "became a fan favorite overnight. Is she a serial killer?"
+  },
+     ,{
+    id:    "092",
+    week:  14,
+    date:  "2026-11-25",
+    time:  "09:05",
+    title: "My Brother Gets a Pass",
+    dek:   "A single scroll. A larger story.",
+    image: "images/capture-092.png",
+    alt:   "An X For You feed with a live banner reading '@AJEnglish is live.' fka twinks posts 'Worst genre of football fans are those who support Manchester United and Real Madrid.' Below, itfc_Jack7 posts 'The size of this fucking unit at the mud club' with laughing emoji and the hashtag #GTAVI, above two GTA 6 screenshots: a heavyset character walking across dirt beside a motorhome, and a close-up of a man in camouflage. Below that, Pikneye posts 'you cant even enter 4% of the buildings in GTA V btw,' quoting internet hall of fame: 'Grand Theft Auto 6' features 1,563 enterable buildings,' with a third line cut off. The clock reads 09:05 and the battery is at 21 percent.",
+    tags:  ["real-madrid", "manchester-united", "fandom", "gta-6", "open-world", "always-live"],
+    demand:   "provoke",
+    followed: false,
+    obscured: false,
+    cutOff:   true,
+
+    preview: "My brother is a Manchester United fan, and I think he is a pretty " +
+             "great guy. If he were a Real Madrid fan, however, we might have " +
+             "a problem.",
+
+    pins: [
+      { x: 90, y: 30,   label: "PROVOCATION", text: "Two entire fan bases are dismissed in a single sentence" },
+      { x:  7, y: 31.5, label: "EXCEPTION",   text: "My personal connection complicates an otherwise easy agreement" },
+      { x: 60, y: 41.3, label: "RETURN",      text: "GTA takes back the feed after a brief interruption from football" },
+      { x:  7, y: 84,   label: "COMPARISON",  text: "The difference between two open worlds is reduced to how many doors can be opened" }
+    ],
+
+    record: "On November 25, 2026, at 9:05 a.m., I took this screenshot just " +
+            "before getting ready for an opening-to-closing shift at work. It " +
+            "was my first twelve-hour shift since GTA 6 came out. My brother " +
+            "is a Manchester United fan. A live banner read that AJEnglish is " +
+            "live. I do not follow any of the accounts shown.",
+
+    remark: "My first twelve-hour shift since GTA 6 came out. Maybe I will " +
+            "just bring my PS5 to work. Before returning to its regularly " +
+            "scheduled GTA programming, X decided to remind me of my disdain " +
+            "for Real Madrid. I have to agree with the poster, although I " +
+            "think my brother is an exception to the rule. He is a Manchester " +
+            "United fan, and I happen to think he is a pretty great guy. If he " +
+            "were a Real Madrid fan, though, I might think a little less of " +
+            "him. The last post brings me back to something I was thinking " +
+            "about in capture 089. Beyond the graphical differences, playing " +
+            "GTA 6 has reminded me just how little interaction GTA 5 offered " +
+            "with its environment. If you were not doing missions or driving " +
+            "on the sidewalk, there really was not much to do. Having an " +
+            "enormous map means considerably less when so much of it is " +
+            "essentially scenery. The building counts belong to the accounts " +
+            "making them, not to anything I counted. What is particularly " +
+            "unfortunate is that my feed decided to remind me of everything I " +
+            "could be exploring on the morning I had to spend twelve hours at " +
+            "work."
+  },
+     ,{
+    id:    "093",
+    week:  14,
+    date:  "2026-11-26",
+    time:  "21:02",
+    title: "Too Much Game, Apparently",
+    dek:   "A single scroll. A larger story.",
+    image: "images/capture-093.png",
+    alt:   "An X For You feed with a live banner showing KC vs BUF, Q2 15:00, and a second college tile at the right edge. Justin posts the quoted phrase 'game is too overwhelming' above a quoted post by wstgoat7 listing complaints: '- 30 fps, - game is too overwhelming, - can't cheat, - can't run in hotel, - no casinos...' That post in turn quotes GTA 6 Unlimited asking 'Now that we've had a few days to play GTA 6, what's one thing you D...' beside a GTA 6 image. Below is a labeled Fantasy President Career advertisement reading 'Would you be a good president...' above a screenshot of a game that offers Donald Trump, Joe Biden and Barack Obama as starting points, with electoral maps and a 'Play now' button. The clock reads 21:02.",
+    tags:  ["gta-6", "gaming-discourse", "borrowed-frame", "gambling", "fantasy-president", "always-live"],
+    demand:   "provoke",
+    obscured: false,
+    cutOff:   true,
+
+    preview: "Someone is upset that GTA 6 does not have casinos. Meanwhile, " +
+             "Kalshi has spent an entire semester unsuccessfully trying to get " +
+             "me to gamble in real life.",
+
+    pins: [
+      { x: 80, y: 28.4, label: "FRAMING",    text: "One complaint is singled out for ridicule before I even read the others" },
+      { x: 80, y: 36,   label: "CRITICISM",  text: "Technical limitations and personal preferences occupy the same list" },
+      { x: 70, y: 44.3, label: "IRONY",      text: "Someone is actively asking for something my feed has spent months trying to sell me" },
+      { x:  7, y: 78,   label: "CONVERSION", text: "An advertisement finally gets me to participate" }
+    ],
+
+    record: "On November 26, 2026, at 9:02 p.m., I took this screenshot while " +
+            "hanging out with my girlfriend and playing GTA 6. A live banner " +
+            "carried an NFL game, Kansas City against Buffalo, at the start of " +
+            "the second quarter. I eventually tried the advertised Fantasy " +
+            "President Career game, selected Donald Trump, and issued Ban " +
+            "China as my first executive order. The simulation responded " +
+            "extremely favorably.",
+
+    remark: "I really do not know how much more GTA discourse I can take. " +
+            "Game is too overwhelming might be the worst complaint I have ever " +
+            "heard in my life. God forbid there is too much to do in a video " +
+            "game. The casino complaint tells me this person is probably a GTA " +
+            "Online fanboy. Outside of GTA Online and San Andreas, casinos " +
+            "have hardly been central to my experience with the franchise. " +
+            "Even when they were available, I never used them. Think about " +
+            "that. Kalshi has spent an entire semester trying to get me to " +
+            "gamble in real life, and I will not even do it in a video game. " +
+            "Also, I am sorry, but if you are complaining about 30 fps, you " +
+            "are a loser. That concludes my rant. Interestingly enough, I " +
+            "actually tried the presidential simulator advertised underneath " +
+            "and had a pretty good time. I played as Trump, and my first " +
+            "executive order was Ban China. I deliberately picked something " +
+            "ridiculous, and judging by the game's response, it was apparently " +
+            "the most popular decision in presidential history. That part " +
+            "happened after the screenshot, so the frame shows the invitation " +
+            "and not what I did with it. Maybe I should be his advisor. " +
+            "Actually, no thanks. After months of rejecting gambling " +
+            "advertisements, it took the opportunity to run the country into " +
+            "the ground to finally get me to click one."
+  },
+     ,{
+    id:    "094",
+    week:  14,
+    date:  "2026-11-27",
+    time:  "09:04",
+    title: "Clocking In for Another Shift in Leonida",
+    dek:   "A single scroll. A larger story.",
+    image: "images/capture-094.png",
+    alt:   "An X For You feed with no live banner. CanineDeGuh posts in capitals, 'LMAOOO THE FUCKING NOISE IT MAKES AND HER FALLING SHDHDNXND BRO,' quoting a post by bee that reads 'i'm crying lmfaooooooo' above a muted GTA 6 video. The video carries the overlaid text 'date night with Lucia' with a broken-heart emoji and a House of Highlights watermark, and shows a turquoise and white car stopped on a sunlit sidewalk. Below is a labeled Fantasy President Career advertisement reading 'Would you be a good president...' above a screenshot offering Donald Trump and Joe Biden as starting points beside electoral maps, cut off at the bottom. The clock reads 09:04.",
+    tags:  ["gta-6", "slapstick", "borrowed-frame", "fantasy-president", "repetition"],
+    demand:   "amuse",
+    followed: false,
+    obscured: false,
+    cutOff:   true,
+
+    preview: "Coffee in hand, recliner occupied, ready for another productive " +
+             "day in Leonida. Apparently, the White House wants me back, too.",
+
+    pins: [
+      { x: 80, y: 23.4, label: "REACTION",   text: "The sound of the collision becomes a selling point for the clip" },
+      { x: 75, y: 30.3, label: "SECONDHAND", text: "Two layers of laughter precede the actual joke" },
+      { x:  7, y: 36,   label: "IRONY",      text: "A romantic outing becomes an exercise in physical comedy" },
+      { x:  7, y: 84,   label: "REPETITION", text: "Yesterday's successful distraction returns for another term" }
+    ],
+
+    record: "On November 27, 2026, at 9:04 a.m., I took this screenshot while " +
+            "sitting in my recliner with my morning coffee, getting ready to " +
+            "play GTA 6 again. I watched the embedded video and recognized the " +
+            "Fantasy President Career advertisement from the previous capture. " +
+            "No live banner was present. I do not follow any of the accounts " +
+            "shown.",
+
+    remark: "Friday morning, coffee in hand, getting ready to clock in for " +
+            "another shift in GTA 6. And what do you know? More GTA 6 on my " +
+            "feed. This game has some absolutely ridiculous slapstick comedy, " +
+            "and I am here for it. In this particular video, Jason crashes " +
+            "into a streetlight, gets out of the car, and the streetlight " +
+            "promptly falls on his head. I can confirm that the noise it makes " +
+            "is, in fact, hilarious. None of that survives the screenshot. The " +
+            "still holds a parked car and a caption, and the entire joke is in " +
+            "the motion and the sound I watched before taking it. GTA 6 is one " +
+            "of the funniest games I have ever played. What I particularly " +
+            "appreciate is how much of the comedy comes from things that " +
+            "happen outside of the actual story. You can spend an unbelievable " +
+            "amount of time and money creating a detailed, realistic world, " +
+            "and sometimes the funniest thing to come out of it is a " +
+            "streetlight falling on someone's head. It really is the game that " +
+            "keeps on giving. Speaking of returning to work, Fantasy President " +
+            "Career apparently wants me back in the Oval Office. I gave it a " +
+            "shot yesterday, and I think I have accomplished enough during my " +
+            "brief presidency. Whether it came back because I clicked it, I " +
+            "cannot tell from the frame. I have more pressing matters to " +
+            "attend to in Leonida."
+  },
+     ,{
+    id:    "095",
+    week:  14,
+    date:  "2026-11-28",
+    time:  "22:37",
+    title: "I\u2019ll Die on This Mountain",
+    dek:   "A single scroll. A larger story.",
+    image: "images/capture-095.png",
+    alt:   "An X For You feed with no live banner. My Archer, My Fryboy posts 'Chapter 1 of RDR2 may be the worst section of any game ever made and I mean that without any hyperbole it is doodoo dogshit.' The post quotes AnkiT: 'A side-by-side Seriesgraph comparison of last two Major Projects of Rockstar Games,' above a graphic headed 'RDR II vs GTA VI' showing two grids of color-coded ratings, mostly green, with Red Dead Redemption 2 averaging 9.0 out of 10 from 96 raters and Grand Theft Auto VI averaging 8.7 from 1,612 users. Below is a labeled Fantasy President Career advertisement reading 'Run the country your way...' above a screenshot offering Donald Trump, Joe Biden and Barack Obama as starting points beside electoral maps, cut off at the bottom. The clock reads 22:37.",
+    tags:  ["red-dead-redemption-2", "gta-6", "fandom", "borrowed-frame", "fantasy-president", "repetition"],
+    demand:   "provoke",
+    followed: false,
+    obscured: false,
+    cutOff:   true,
+
+    preview: "Normally, I would say comparison is the thief of joy. However, if " +
+             "we are going to disrespect Chapter 1 of Red Dead Redemption 2, " +
+             "we have a problem.",
+
+    pins: [
+      { x: 80, y: 26,   label: "PROVOCATION",   text: "An extraordinarily strong opinion about a relatively short introduction" },
+      { x: 86, y: 29.3, label: "SOURCE",        text: "A comparison between my two favorite games becomes the basis for an argument" },
+      { x:  7, y: 44,   label: "CONTRADICTION", text: "The displayed ratings suggest considerably more appreciation than the caption does" },
+      { x:  7, y: 76,   label: "REPETITION",    text: "A third consecutive appearance from my former administration" }
+    ],
+
+    record: "On November 28, 2026, at 10:37 p.m., I took this screenshot after " +
+            "nearly forgetting to make my daily capture. Red Dead Redemption 2 " +
+            "and GTA 6 are my two favorite video games of all time. I " +
+            "recognized the presidential simulator advertisement from the " +
+            "previous two captures but did not return to the game. No live " +
+            "banner was present. I do not follow any of the accounts shown.",
+
+    remark: "Normally, I say comparison is the thief of joy, but when the " +
+            "comparison is between my two favorite video games of all time, I " +
+            "will entertain it. However, My Archer, My Fryboy, we have a " +
+            "problem. I think calling Chapter 1 of Red Dead Redemption 2 the " +
+            "worst section of any video game ever made is an incredibly low-IQ " +
+            "take. Maybe I am just a snob. It is a great introduction to the " +
+            "mechanics of the game, and the restrictions imposed on you make " +
+            "the sheer scale and freedom of the world that much more " +
+            "impressive when you finally come down off the mountain. You get " +
+            "some great shootouts, explore the peaks of the snowy mountains, " +
+            "and rescue one of gaming's greatest protagonists, John Marston, " +
+            "from a pack of wolves. That, to me, is cinema. The ratings in the " +
+            "graphic are somebody else's compilation, not a measurement of " +
+            "anything, but they are sitting right there in green underneath a " +
+            "caption that says the opposite. It is also funny that a graphic " +
+            "comparing two entire games managed to generate a discussion about " +
+            "just the opening chapter of one of them. Naturally, that is the " +
+            "part my feed got me worked up about. Fantasy President Career is " +
+            "back for the third consecutive day. I appreciate the continued " +
+            "interest, but I will not be seeking reelection."
+  },
+     ,{
+    id:    "096",
+    week:  14,
+    date:  "2026-11-29",
+    time:  "10:15",
+    title: "At Least Russell Made Contact",
+    dek:   "A single scroll. A larger story.",
+    image: "images/capture-096.png",
+    alt:   "An X For You feed with no live banner. Kalshi FC posts with siren emoji, 'BREAKING: Jude Bellingham has released a STATEMENT on JB5 app,' then quotes him: 'I'm 100% sure there was contact with my knee and thigh, and the angle from behind proves it, in my opinion. I don't really understand why that angle wasn't shown to the referee on the screen.' Two images follow: Bellingham in a white Real Madrid shirt shielding the ball from two players in blue and white stripes, and a replay still of feet around the ball above a screenshot of his full statement. Below, Formula 1 posts 'Russell into the wall!' and 'An agonising end to George's quest for the win,' with a notice reading 'Video will play after ad' and an Oracle advertisement in the player. The clock reads 10:15.",
+    tags:  ["real-madrid", "jude-bellingham", "fandom", "kalshi", "kalshi-fc", "formula-1"],
+    demand:   "provoke",
+    followed: true,
+    obscured: false,
+    cutOff:   true,
+
+    preview: "Jude Bellingham insists there was contact. Fortunately, the second " +
+             "post leaves considerably less room for debate.",
+
+    pins: [
+      { x: 80, y: 24.5, label: "URGENCY",      text: "A footballer defending himself receives the breaking news treatment" },
+      { x: 70, y: 32.3, label: "DEFENSE",      text: "Absolute certainty about an incident that remains disputed" },
+      { x:  7, y: 50,   label: "EVIDENCE",     text: "Two images invite me to play referee from my phone" },
+      { x: 70, y: 70.8, label: "SURROUNDINGS", text: "A different sport delivers a considerably less ambiguous collision" }
+    ],
+
+    record: "On November 29, 2026, at 10:15 a.m., I took this screenshot. I " +
+            "was particularly interested in Formula 1 that morning, but Real " +
+            "Madrid appeared first in my feed. I had heard the match " +
+            "commentators describe Bellingham's incident as a blatant dive. No " +
+            "live banner was present. I follow both Kalshi FC and Formula 1.",
+
+    remark: "Real Madrid are at it again. Jude Bellingham, the diver, might be " +
+            "better suited to a career in swimming than football. When even " +
+            "the commentators are calling it a blatant dive, you have to have " +
+            "some humility. Humility, however, is a virtue I am convinced no " +
+            "Real Madrid player possesses. They cry, they cheat, and they " +
+            "complain. It is what they do. Once again, this is my completely " +
+            "unbiased assessment as a Barcelona fan. The images themselves do " +
+            "not settle it, which is the whole argument the post is having. " +
+            "What is particularly funny about this capture, considering the " +
+            "history of this project, is that Kalshi is responsible for " +
+            "delivering my morning dose of football controversy. After " +
+            "spending an entire semester documenting its unsuccessful attempts " +
+            "to get me to gamble, here I am voluntarily following its football " +
+            "account. Apparently, Kalshi has figured out how to get my " +
+            "attention after all. Just not my money. X offers a palate " +
+            "cleanser underneath in the form of George Russell crashing out of " +
+            "the previous race. At least nobody needs to review seventeen " +
+            "different camera angles to establish whether he made contact with " +
+            "the wall. Let us go, Verstappen."
+  },
+     ,{
+    id:    "097",
+    week:  15,
+    date:  "2026-11-30",
+    time:  "08:44",
+    title: "Monday Morning Quarterback",
+    dek:   "A single scroll. A larger story.",
+    image: "images/capture-097.png",
+    alt:   "An X For You feed with a live banner reading '@AJEnglish is live.' LG posts 'Sam Darnold's ability to get sacked out of FG range is unbelievable,' timestamped fourteen hours earlier. Below is a labeled advertisement from Tucker Carlson reading 'ALP is better. Moist pouches, better flavors and more strengths. Welcome to a better time,' above a Cyber Monday graphic of ALP nicotine pouch containers, offers reading 'UP TO 30% OFF,' 'GET A FREE ACCESSORY' and 'FREE SHIPPING ON ORDERS $80+,' a line reading 'The Pouch That Puts America First,' and a large black-on-white panel reading 'WARNING: This product contains nicotine. Nicotine is an addictive chemical.' The source line reads 'From alppouch.com.' The beginning of a post by Thor Nystrom is visible at the bottom. The clock reads 08:44.",
+    tags:  ["seahawks", "sam-darnold", "fandom", "tucker-carlson", "nicotine", "the-second-item", "always-live"],
+    demand:   "provoke",
+    followed: false,
+    obscured: false,
+    cutOff:   true,
+
+    preview: "Apparently, I have some personnel decisions to make for the Seattle " +
+             "Seahawks this morning. Tucker Carlson has a product " +
+             "recommendation for me in the meantime.",
+
+    pins: [
+      { x: 70, y: 30.3, label: "VALIDATION",    text: "A stranger articulates the frustration I brought to my feed" },
+      { x:  7, y: 32.6, label: "TIMING",        text: "Yesterday's frustration survives into the following morning" },
+      { x: 85, y: 41.6, label: "MESSENGER",     text: "An endorsement that immediately works against the product being advertised" },
+      { x:  7, y: 48,   label: "CONTRADICTION", text: "A promise of a better time sits directly above a warning about addiction" }
+    ],
+
+    record: "On November 30, 2026, at 8:44 a.m., I took this screenshot " +
+            "following a difficult Seahawks loss. I was particularly " +
+            "frustrated with Sam Darnold's performance and agreed with LG's " +
+            "assessment. A live banner read that AJEnglish is live. I do not " +
+            "use nicotine, and I do not follow any of the accounts shown.",
+
+    remark: "LG took the words right out of my mouth. I am quite literally " +
+            "being a Monday morning quarterback right now, but goddamn, why " +
+            "can we not just start Drew Lock? The guy has been a dawg this " +
+            "season, and we are throwing away our playoff chances. Look at me " +
+            "talking like I am on the team. What is particularly effective " +
+            "about this post is how little it needs to say. There is no " +
+            "highlight, no statistical breakdown, and no lengthy explanation. " +
+            "I watched the game. I know exactly what LG is talking about, and " +
+            "I was already pissed off before I even opened the app. Sometimes " +
+            "the feed does not need to manufacture outrage. It just needs to " +
+            "find someone who shares mine. The post is frustration, not " +
+            "analysis, which is exactly why it worked on me. The " +
+            "advertisement underneath, however, is a spectacular miss. I hate " +
+            "Tucker Carlson with every fiber of my being, and I do not use " +
+            "nicotine. Zero for two. I do find it interesting that after " +
+            "spending so much of this semester being offered opportunities to " +
+            "gamble, I am now being offered another potentially addictive " +
+            "habit at a Cyber Monday discount. The slot has not changed. The " +
+            "product has. I will stick to the Seahawks. That is already an " +
+            "unhealthy enough relationship."
+  },
+     ,{
+    id:    "098",
+    week:  15,
+    date:  "2026-12-01",
+    time:  "19:46",
+    title: "The Spice Must Flow, and So Must the Discourse",
+    dek:   "A single scroll. A larger story.",
+    image: "images/capture-098.png",
+    alt:   "An X For You feed with a live banner showing ATL vs MIA, Q1 8:24, and a second tile at the right edge. RDJ posts 'brother I tried watching Dune 1 and 2 just to fit since everyone calls it peak cinema,' then 'but to my surprise, having watched both the films, I still don't understand a damn thing that's going around in the film apart from zendaya and timothee being in a relationship, what the hell' with a crying emoji. The post quotes Jackson: 'Few early reviews calling DUNE 3 the BEST of the trilogy' and '2 and a half hours of MAD THEATRICAL experience loading,' above a muted video still of a man's face in low light, labeled 'Paul Atre1des.' Below is a labeled Tesla Energy advertisement reading 'Powerwall keeps your family's routine going even during outages,' cut off at the bottom. The clock reads 19:46.",
+    tags:  ["dune", "film", "fandom", "borrowed-frame", "anticipation", "always-live"],
+    demand:   "provoke",
+    followed: false,
+    obscured: false,
+    cutOff:   true,
+
+    preview: "I am a self-admitted Dune snob. Telling me you watched both " +
+             "movies and only understood that Timothee Chalamet and Zendaya " +
+             "are dating feels like a personal invitation to argue.",
+
+    pins: [
+      { x: 86, y: 40.6, label: "PROVOCATION",   text: "Two films' worth of political, religious, and philosophical conflict reduced to a relationship" },
+      { x: 70, y: 49.8, label: "CONTRAST",      text: "One person's confusion sits directly above another's excitement" },
+      { x:  7, y: 65,   label: "FORESHADOWING", text: "The character at the center of what I expect to be a divisive conclusion" },
+      { x:  7, y: 90.2, label: "SURROUNDINGS",  text: "A different kind of power struggle appears underneath" }
+    ],
+
+    record: "On December 1, 2026, at 7:46 p.m., I took this screenshot. I am " +
+            "a fan of both the Dune novels and their film adaptations and was " +
+            "eagerly anticipating the third film. A live banner carried an NBA " +
+            "game, Atlanta against Miami, early in the first quarter. I do not " +
+            "follow any of the accounts shown.",
+
+    remark: "I think X is trying to bait me into an interaction here. I am " +
+            "admittedly a Dune snob, and I will go to bat for both these " +
+            "movies and the books. The plot of Dune is really only as " +
+            "difficult to follow as you make it. It does require you to " +
+            "actually pay attention to the movie, which I understand is a " +
+            "pretty big ask these days. To sit through both films and come " +
+            "away with nothing other than the fact that Zendaya and Timothee " +
+            "Chalamet are in a relationship is impressive. Anyway, I am " +
+            "incredibly excited for Dune: Part Three, or as I will be calling " +
+            "it, Dune Messiah. Having read the book, I have a feeling this " +
+            "movie is going to divide audiences, particularly those who are " +
+            "not prepared to see Paul Atreides in a different light. I am " +
+            "almost as interested in seeing how people respond to the film as " +
+            "I am in seeing the film itself. That expectation comes from the " +
+            "novel, not from the frame, and the early reviews are the quoted " +
+            "post's claim rather than anything I checked. There is also " +
+            "something particularly fitting about encountering a complaint " +
+            "about the attention required to understand Dune on a platform " +
+            "dedicated to constantly redirecting mine. Time will tell. Long " +
+            "live the fighters."
+  },
+     ,{
+    id:    "099",
+    week:  15,
+    date:  "2026-12-02",
+    time:  "10:54",
+    title: "In Solidarity With David Lynch",
+    dek:   "A single scroll. A larger story.",
+    image: "images/capture-099.png",
+    alt:   "An X For You feed with a live banner reading '@AJEnglish is live' and a second tile at the right edge. bulu posts 'DUNE 2021 vs. DUNE 1984' and 'the cinematic difference' above four images: Kyle MacLachlan standing before a line of soldiers on sand and in close-up indoors, labeled 'Paul Atreides' and 'Lisan al Gaib,' paired with Timothee Chalamet in close-up in a hooded robe and standing in a dim hall. Below, Entertainment Tonight posts 'Zooey Deschanel's kids have some pretty hot takes when it comes to her Thanksgiving menu,' with a notice reading 'Video will play after ad' and a Dove Men+Care advertisement in the player. The clock reads 10:54.",
+    tags:  ["dune", "david-lynch", "denis-villeneuve", "film", "fandom", "always-live"],
+    demand:   "distract",
+    obscured: false,
+    cutOff:   true,
+
+    preview: "I am such a huge David Lynch fan that I refuse to watch one of " +
+             "his movies. Allow me to explain.",
+
+    pins: [
+      { x: 80, y: 28.5, label: "FRAMING",      text: "Two interpretations of the same source material are placed in direct competition" },
+      { x: 75, y: 32.2, label: "ABSENCE",      text: "The circumstances behind Lynch's dissatisfaction with his adaptation are nowhere in this comparison" },
+      { x:  7, y: 48,   label: "COMPARISON",   text: "Two actors separated by nearly four decades inhabit the same character" },
+      { x: 70, y: 76.5, label: "SURROUNDINGS", text: "The conversation moves from the fate of Arrakis to Thanksgiving dinner" }
+    ],
+
+    record: "On December 2, 2026, at 10:54 a.m., I took this screenshot during " +
+            "my first break at work. I am a huge David Lynch fan but have " +
+            "deliberately avoided watching his 1984 adaptation of Dune out of " +
+            "respect for his own dissatisfaction with the finished film. I " +
+            "have seen Denis Villeneuve's adaptations. A live banner read that " +
+            "AJEnglish is live.",
+
+    remark: "Dune returns to the timeline for the second consecutive day, this " +
+            "time bringing one of my favorite filmmakers into the " +
+            "conversation. I am a huge David Lynch fan. So much so that I " +
+            "stand in solidarity with the man and refuse to watch his 1984 " +
+            "adaptation of Dune. If the finished product was not good enough " +
+            "for David Lynch, it is not good enough for me. I recognize the " +
+            "irony of being such a fan of both Dune and David Lynch while " +
+            "actively avoiding the one place where those two interests " +
+            "intersect. You would think a David Lynch adaptation of Dune would " +
+            "be right up my alley. Under different circumstances, I imagine it " +
+            "would have been. What is interesting about this comparison is " +
+            "that it invites me to judge the two films based on their visual " +
+            "differences, while my decision to avoid one of them has very " +
+            "little to do with anything visible here. I have not watched the " +
+            "1984 film, so this is not a firsthand comparison, and the reasons " +
+            "I am bringing to it are not in the post. Lynch's filmography is " +
+            "impressive enough without me feeling obligated to complete it. I " +
+            "will happily stick with Denis's interpretation of the universe " +
+            "and leave David out of this one."
+  },
+     ,{
+    kind:    "gap",
+    id:      "099a",
+    week:    15,
+    date:    "2026-12-03",
+    title:   "Happy Birthday, Dad!",
+    reason:  "No capture. My dad's birthday.",
+    preview: "The feed could wait. We had a birthday to celebrate.",
+    record:  "December 3 was my dad's birthday. I went out to dinner with my family to celebrate. We were out during my designated capture window, and I chose not to take a screenshot.",
+    remark:  "The last time I missed a capture, it was September 3, my anniversary. Exactly three months later, to the day, I find myself missing another capture for a very similar reason. I was out celebrating my dad's birthday with my family, and quite frankly, I did not want to devote any of my attention to my phone when the real world, in this case my dad, was considerably more deserving of it. Earlier in the semester, I might have been frustrated with myself for missing a capture, especially considering how close I am to reaching 100. At this point, I am perfectly content with leaving another empty space in the archive. I think the circumstances surrounding these two missing days say just as much about my relationship with my feed as any of the screenshots I have collected. There will always be another post waiting for me. There will only be so many opportunities to sit down with my family and celebrate my dad's birthday. Happy Birthday, Dad!"
+  },
+     ,{
+    kind:    "gap",
+    id:      "099b",
+    week:    15,
+    date:    "2026-12-04",
+    title:   "100 Will Have to Wait",
+    reason:  "No capture. The day got away from me.",
+    preview: "Yesterday, I deliberately disconnected. Today, I think I enjoyed it a little too much.",
+    record:  "December 4 was my second consecutive missed capture. The day got away from me, and I forgot to take my screenshot within the designated window.",
+    remark:  "Honestly, the day just got away from me. Unlike yesterday, I did not make a conscious decision to skip my capture. However, I do think that on some subconscious level, yesterday's break from social media reminded me how nice it is to disconnect. There is something funny about spending an entire semester making a conscious effort to open an app that I might otherwise have been perfectly content leaving closed. Somewhere along the way, documenting my relationship with social media became its own reason to engage with it. I also find it pretty funny that after 99 captures, I have managed to miss two consecutive days when I am sitting right on the doorstep of a fairly significant milestone. You would think that alone would have been enough to remind me. Apparently, I was more comfortable being disconnected than I realized. Capture 100 will have to wait."
+  },
+     ,{
+    id:    "100",
+    week:  15,
+    date:  "2026-12-05",
+    time:  "18:15",
+    title: "100 Captures, Two Kalshis, Zero Bets",
+    dek:   "A single scroll. A larger story.",
+    image: "images/capture-100.png",
+    alt:   "An X For You feed with a live banner showing TEX vs UGA at halftime and a second tile at the right edge. Kalshi FC posts in capitals with siren emoji, 'IGOR THIAGO HAS DONE IT!!! BRENTFORD EQUALIZES ON THE LAST MINUTE!!! WHAT IS CITY DEFENSE DOING!!?' above a muted clip of a player in red and white stripes carrying a yellow ball from the goal, with a scorebug reading BRE 0-1 MCI at 87:52 and an overlay reading 'FOLLOW @TalkfootX.' Immediately below is a labeled Kalshi advertisement reading 'The next era of trading. The first US perpetuals exchange...' above a dark panel reading 'More Exposure Starts With One Slider' and a trading interface showing BTC Up at 6.1X, cut off at the bottom. At the top of the phone, a DoorDash indicator reads 'By 18:17' beside a clock reading 18:15.",
+    tags:  ["milestone", "kalshi-fc", "kalshi", "the-second-item", "football", "always-live"],
+    demand:   "sell",
+    followed: true,
+    obscured: false,
+    cutOff:   true,
+
+    preview: "After two consecutive missed captures, I finally made it to 100. " +
+             "Apparently, Kalshi wanted to be here for the occasion. Twice.",
+
+    pins: [
+      { x: 70, y: 5.8,  label: "OUTSIDE THE FRAME", text: "Something considerably more important is scheduled to arrive in two minutes" },
+      { x:  7, y: 32.6, label: "MILESTONE",         text: "An account associated with one of the most recurring themes of this project greets me for capture 100" },
+      { x:  7, y: 45,   label: "INTEREST",          text: "A genuine interest of mine gives the brand a reason to occupy my attention without a direct sales pitch" },
+      { x: 80, y: 75,   label: "REPETITION",        text: "The same brand occupies consecutive positions under two different identities" }
+    ],
+
+    record: "On December 5, 2026, at 6:15 p.m., I took this screenshot during " +
+            "my first break at work. After missing December 3 and 4, I finally " +
+            "reached my hundredth numbered capture. A live banner carried a " +
+            "college football game, Texas against Georgia, at halftime. I was " +
+            "also waiting for my DoorDash order, which was scheduled to arrive " +
+            "in two minutes. I follow Kalshi FC.",
+
+    remark: "Well, we made it. One hundred captures. And honestly, I could " +
+            "not have scripted a more fitting way to reach this milestone. " +
+            "After taking a relatively lengthy hiatus from trying to get me to " +
+            "gamble, Kalshi decided to double dip. What makes this " +
+            "particularly funny is that I actually follow Kalshi FC. I have " +
+            "spent an entire semester rejecting this company's advances while " +
+            "voluntarily consuming its football content. I suppose I have to " +
+            "give them some credit for that. The two posts sitting one above " +
+            "the other does not prove they were placed together, but it is the " +
+            "shape this archive has been recording since week one. Reaching " +
+            "100 captures has me reflecting on just how much work has gone " +
+            "into this project and how much my approach has changed since " +
+            "September. I started out looking for rage bait and ended up " +
+            "documenting everything from gambling advertisements and sports " +
+            "rivalries to my morning coffee, my relationship, and thirteen " +
+            "years of anticipation for a video game. Somewhere along the way, " +
+            "those seemingly insignificant details became some of my favorite " +
+            "parts of the archive. And I think it is fitting that even in this " +
+            "milestone capture, there is another little piece of my life " +
+            "tucked away at the very top of the screen. Kalshi wanted my " +
+            "money. I was wondering where my food was. Two minutes away, " +
+            "apparently."
   }
   /* Add the next capture below, after a comma:
 

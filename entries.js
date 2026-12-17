@@ -31,19 +31,34 @@ var TAG_NOTES = {
            "a bet. Kalshi, FanDuel, DraftKings, NYRA, Novig. The subject above " +
            "the slot changes every day — a murder trial, a trailcam, a tennis " +
            "loss, a Zelda joke. What sits below it is a category rather than a " +
-           "company, and over seven weeks the offers have climbed from a brand " +
-           "name to two thousand dollars, and from sports predictions to " +
-           "leveraged trading with a clock running."
+           "company, and the offers climbed from a brand name to two thousand " +
+           "dollars, and from sports predictions to leveraged trading with a " +
+           "clock running. Then the category widened. Some days the slot held " +
+           "nothing to bet on at all: a satellite dish, a football highlight, " +
+           "a presidential simulator I actually clicked. One morning it held " +
+           "nicotine pouches at a Cyber Monday discount, which is a different " +
+           "product making the same offer. And on the hundredth day the slot " +
+           "traded places with the thing above it. Kalshi was the first post, " +
+           "not the second, and not as an advertisement — as a football " +
+           "account I had chosen to follow. The company spent a semester " +
+           "buying the space underneath whatever caught my eye, and ended up " +
+           "owning the thing that catches it."
   },
   "always-live": {
     title: "Always Live",
     ask:   "Is there a live banner at the top of your feed as you read this? What is in it?",
     note:  "A live module docked above the feed. For three days it carried Al " +
-           "Jazeera English. One day it was gone. Then an NFL scoreboard. Then it " +
-           "became a row that reordered itself. Then a listening room with " +
-           "forty-three people in it and a title I could not finish reading. The " +
-           "slot is the constant; what it broadcasts is not. I have never once " +
-           "opened it."
+           "Jazeera English. One day it was gone. Then an NFL scoreboard. Then " +
+           "it became a row that reordered itself. Then a listening room with " +
+           "forty-three people in it and a title I could not finish reading. I " +
+           "wrote that the slot was the constant and the broadcast the " +
+           "variable. The archive proved me half wrong. The slot goes missing " +
+           "too, a dozen times now, sometimes for days together, and the feed " +
+           "closes over the gap as though nothing had been there. When it " +
+           "comes back it is a hockey pregame, a basketball tip-off, a college " +
+           "football halftime, and every so often Al Jazeera English again, " +
+           "now in a smaller wording. The only thing that has never changed is " +
+           "that I have never once opened it."
   },
   "borrowed-frame": {
     title: "Secondhand",

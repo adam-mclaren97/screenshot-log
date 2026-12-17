@@ -104,7 +104,7 @@ var BEYOND = {
     "the room around them left in."
   ],
 
-  steps: ["048", "055", "032", "039"],
+  steps: ["032", "055", "087", "086"],
 
   closingId:   "009a",
   closingLine: "The feed kept going. I had somewhere else to be.",

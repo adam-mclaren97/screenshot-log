@@ -42,7 +42,11 @@ var TAG_NOTES = {
            "not the second, and not as an advertisement — as a football " +
            "account I had chosen to follow. The company spent a semester " +
            "buying the space underneath whatever caught my eye, and ended up " +
-           "owning the thing that catches it."
+           "owning the thing that catches it. One reader has answered so " +
+           "far. My professor, John Drew, opened one of these captures and " +
+           "the first thing he noticed was the advertisement: \"Trade gold " +
+           "markets on Kalshi.\" Not the post it was sitting under. One " +
+           "glance, and the slot won."
   },
   "always-live": {
     title: "Always Live",
